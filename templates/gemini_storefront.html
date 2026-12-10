@@ -1600,6 +1600,1716 @@ input[type=radio]:checked+label,input[type=checkbox]:checked+label{background:#e
   }
 }
 
+
+/* Homepage offer + five-card navigation refresh */
+.kf-home-welcome-offer{display:grid;grid-template-columns:1.15fr .85fr;align-items:center;gap:24px;margin:14px 0 18px;padding:24px 30px;border:1px solid #d6e5d0;border-radius:20px;background:linear-gradient(110deg,#123d2b 0%,#1c6040 100%);color:#fff;box-shadow:0 12px 30px #183d2515}
+.kf-home-welcome-offer .kf-kicker{color:#d7ead8}
+.kf-home-welcome-offer .kf-kicker i{background:#9acb83;box-shadow:0 0 0 4px #ffffff20}
+.kf-welcome-offer-copy h1{margin:8px 0 5px;color:#fff;font-size:clamp(27px,3vw,39px);letter-spacing:-1.1px;line-height:1.08}
+.kf-welcome-offer-copy p{margin:0;color:#e0eee0;font-size:14px}
+.kf-welcome-offer-action label{display:block;margin-bottom:6px;color:#e6f0e5;font-size:12px;font-weight:750}
+.kf-welcome-offer-form{display:flex;gap:8px}
+.kf-welcome-offer-form input{min-width:0;flex:1;padding:12px 13px;border:1px solid #ffffff55;border-radius:10px;background:#fff;color:#203329;font:inherit}
+.kf-welcome-offer-form .btn{border-radius:10px;background:#f0f5e9;color:#153f2d;white-space:nowrap}
+.kf-welcome-offer-action>small{display:block;margin-top:7px;color:#d4e4d6;font-size:10px}
+.kf-home-quicknav{grid-template-columns:repeat(5,minmax(0,1fr));gap:12px;margin-bottom:22px}
+.kf-home-quicknav>button{min-height:112px;padding:13px;position:relative}
+.kf-home-quicknav>button.kf-home-deal-panel{display:flex;flex-direction:column;align-items:flex-start;justify-content:center;gap:5px;text-align:left}
+.kf-home-quicknav .kf-home-deal-panel .kf-deal-panel-icon{display:grid;place-items:center;width:30px;height:30px;margin-bottom:1px;border-radius:9px;background:#e5efdf;color:#286b45;font-size:18px}
+.kf-home-quicknav .kf-home-deal-panel .eyebrow{font-size:8px;letter-spacing:.8px}
+.kf-home-quicknav .kf-home-deal-panel>b{font-size:16px;color:#173f2b}
+.kf-home-quicknav .kf-home-deal-panel>small{font-size:10px;line-height:1.3;color:#6d7b70}
+.kf-home-quicknav .kf-home-deal-panel>strong{display:block;margin-top:2px;color:#1b6340;font-size:11px}
+.kf-home-quicknav .kf-home-deal-panel>strong i{font-style:normal;font-size:15px}
+.kf-home-quicknav .kf-quicknav-sub{gap:8px}
+.kf-home-quicknav .kf-sub-price-callout{min-width:0;padding-left:9px}
+.kf-home-quicknav .kf-sub-price-callout b{font-size:clamp(18px,1.8vw,25px)!important;letter-spacing:-.6px}
+.kf-home-quicknav .kf-sub-price-callout em{font-size:9px}
+.kf-top-six{grid-template-columns:repeat(6,minmax(0,1fr))}
+.kf-top-six .kf-shortcut-image{height:125px}
+@media(max-width:1000px){
+ .kf-home-quicknav{grid-template-columns:repeat(3,minmax(0,1fr))}
+ .kf-home-quicknav>button{min-height:100px}
+ .kf-home-quicknav>button:nth-child(4){grid-column:1/2}
+ .kf-home-quicknav>button:nth-child(5){grid-column:2/4}
+ .kf-top-six{grid-template-columns:repeat(3,minmax(0,1fr))}
+}
+@media(max-width:720px){
+ .kf-home-welcome-offer{grid-template-columns:1fr;gap:14px;margin:8px 0 12px;padding:19px 17px;border-radius:17px}
+ .kf-welcome-offer-copy h1{font-size:29px}
+ .kf-welcome-offer-copy p{font-size:12px}
+ .kf-welcome-offer-form{flex-direction:column}
+ .kf-welcome-offer-form .btn{width:100%}
+ .kf-home-quicknav{grid-template-columns:repeat(6,minmax(0,1fr));gap:8px}
+ .kf-home-quicknav>button{grid-column:span 2;min-height:102px;padding:10px;gap:7px;align-items:flex-start;flex-wrap:wrap}
+ .kf-home-quicknav>button:nth-child(4){grid-column:2/span 2}
+ .kf-home-quicknav>button:nth-child(5){grid-column:4/span 2}
+ .kf-home-quicknav .kf-quicknav-icon{width:34px;height:34px;flex-basis:34px;font-size:18px}
+ .kf-home-quicknav .kf-quicknav-text{flex-basis:calc(100% - 42px);gap:3px!important}
+ .kf-home-quicknav b{font-size:12px}
+ .kf-home-quicknav .kf-quicknav-text small{font-size:9px}
+ .kf-home-quicknav .kf-quicknav-text strong{font-size:10px;align-items:flex-start}
+ .kf-home-quicknav .kf-quicknav-sub{gap:6px}
+ .kf-home-quicknav .kf-sub-price-callout{width:100%;margin:0;padding:5px 0 0;border:0;border-top:1px solid #ffffff42;align-items:flex-start;text-align:left}
+ .kf-home-quicknav .kf-sub-price-callout b{font-size:18px!important}
+ .kf-home-quicknav .kf-sub-price-callout small{font-size:7px!important}
+ .kf-home-quicknav .kf-sub-price-callout em{font-size:8px}
+ .kf-top-six{grid-template-columns:repeat(2,minmax(0,1fr))}
+}
+
+
+/* KAPTRON FRESH — homepage conversion-focused category card system */
+#appRoot .kf-home-welcome-offer{
+  background:linear-gradient(112deg,#103d2b 0%,#17613e 100%)!important;
+  border:1px solid #2d7650!important;
+  box-shadow:0 14px 34px rgba(13,55,35,.16)!important;
+}
+#appRoot .kf-home-welcome-offer .kf-welcome-offer-copy h1,
+#appRoot .kf-home-welcome-offer h1{
+  color:#fff!important;
+  font-size:clamp(30px,3.15vw,43px)!important;
+  line-height:1.08!important;
+  font-weight:900!important;
+  letter-spacing:-1.15px!important;
+  text-shadow:0 1px 1px rgba(0,0,0,.12)!important;
+}
+#appRoot .kf-home-welcome-offer .kf-welcome-offer-copy h1 span{
+  display:inline-block!important;color:#173f2b!important;background:#f4e89a!important;
+  padding:2px 9px 4px!important;border-radius:8px!important;white-space:nowrap!important;
+}
+#appRoot .kf-home-welcome-offer .kf-welcome-offer-copy p{color:#f0f7ef!important;font-size:15px!important;font-weight:600!important}
+#appRoot .kf-home-welcome-offer .kf-welcome-offer-action label{color:#fff!important;font-size:13px!important}
+#appRoot .kf-home-welcome-offer .kf-welcome-offer-form input{min-height:48px!important;font-size:14px!important}
+#appRoot .kf-home-welcome-offer .kf-welcome-offer-form .btn{
+  min-height:48px!important;padding:0 20px!important;background:#f4e89a!important;color:#153d2a!important;
+  border:1px solid #f4e89a!important;font-size:14px!important;font-weight:900!important;
+  box-shadow:0 5px 14px rgba(0,0,0,.12)!important;
+}
+#appRoot .kf-home-welcome-offer .kf-welcome-offer-form .btn:hover{background:#fff2ad!important;transform:translateY(-1px)}
+#appRoot .kf-home-welcome-offer .kf-welcome-offer-action>small{color:#e5f1e6!important;font-size:11px!important;line-height:1.4!important}
+
+#appRoot .kf-home-quicknav{
+  display:grid!important;grid-template-columns:repeat(5,minmax(0,1fr))!important;
+  gap:14px!important;align-items:stretch!important;margin:0 0 24px!important;
+}
+#appRoot .kf-home-quicknav>button,
+#appRoot .kf-home-refined .kf-home-quicknav>button{
+  box-sizing:border-box!important;display:flex!important;flex-direction:column!important;
+  align-items:flex-start!important;justify-content:flex-start!important;gap:13px!important;
+  width:100%!important;height:218px!important;min-height:218px!important;max-height:218px!important;
+  padding:20px 19px 17px!important;border-radius:19px!important;border:1px solid #dce5d7!important;
+  text-align:left!important;overflow:hidden!important;position:relative!important;
+  box-shadow:0 7px 20px rgba(18,61,43,.075)!important;
+  transition:transform .2s ease,box-shadow .2s ease!important;
+}
+#appRoot .kf-home-quicknav>button:hover{transform:translateY(-4px)!important;box-shadow:0 14px 28px rgba(18,61,43,.15)!important}
+#appRoot .kf-home-quicknav .kf-quicknav-icon,
+#appRoot .kf-home-quicknav .kf-deal-panel-icon{
+  display:grid!important;place-items:center!important;width:60px!important;height:60px!important;min-width:60px!important;
+  flex:0 0 60px!important;border-radius:17px!important;font-size:34px!important;line-height:1!important;
+  margin:0 0 1px!important;background:#eaf2e5!important;color:#205b3b!important;
+  box-shadow:inset 0 0 0 1px rgba(25,78,47,.05)!important;
+}
+#appRoot .kf-home-quicknav .kf-quicknav-text{display:flex!important;flex:1 1 auto!important;flex-direction:column!important;align-items:flex-start!important;gap:5px!important;width:100%!important;min-width:0!important;padding:0!important}
+#appRoot .kf-home-quicknav .kf-quicknav-text b,
+#appRoot .kf-home-quicknav .kf-home-deal-panel>b{
+  display:block!important;margin:0!important;font-size:20px!important;line-height:1.18!important;
+  font-weight:900!important;letter-spacing:-.35px!important;
+}
+#appRoot .kf-home-quicknav .kf-quicknav-text small,
+#appRoot .kf-home-quicknav .kf-home-deal-panel>small{
+  display:block!important;font-size:13px!important;line-height:1.42!important;font-weight:550!important;
+  color:#65766a!important;max-width:100%!important;
+}
+#appRoot .kf-home-quicknav .kf-quicknav-text strong,
+#appRoot .kf-home-quicknav .kf-home-deal-panel>strong{
+  display:flex!important;align-items:center!important;gap:7px!important;margin-top:auto!important;padding-top:5px!important;
+  font-size:14px!important;line-height:1.2!important;font-weight:850!important;color:#1c6240!important;
+}
+#appRoot .kf-home-quicknav .kf-home-deal-panel{justify-content:flex-start!important;gap:8px!important}
+#appRoot .kf-home-quicknav .kf-home-deal-panel .eyebrow{font-size:10px!important;line-height:1.2!important;letter-spacing:.9px!important;font-weight:850!important}
+#appRoot .kf-home-quicknav .kf-quicknav-fresh,
+#appRoot .kf-home-quicknav .kf-quicknav-ready{background:#fff!important;border-color:#e0e8dc!important}
+#appRoot .kf-home-quicknav .kf-quicknav-fresh .kf-quicknav-text b,
+#appRoot .kf-home-quicknav .kf-quicknav-ready .kf-quicknav-text b{color:#173f2b!important}
+#appRoot .kf-home-quicknav .kf-quicknav-sub,
+#appRoot .kf-home-quicknav .kf-offer-preview,
+#appRoot .kf-home-quicknav .kf-bulk-preview{
+  background:linear-gradient(145deg,#123d2b 0%,#1d6542 100%)!important;border-color:#174c34!important;color:#fff!important;
+}
+#appRoot .kf-home-quicknav .kf-quicknav-sub .kf-quicknav-icon,
+#appRoot .kf-home-quicknav .kf-offer-preview .kf-deal-panel-icon,
+#appRoot .kf-home-quicknav .kf-bulk-preview .kf-deal-panel-icon{background:rgba(255,255,255,.15)!important;color:#fff!important}
+#appRoot .kf-home-quicknav .kf-quicknav-sub .kf-quicknav-text b,
+#appRoot .kf-home-quicknav .kf-quicknav-sub .kf-quicknav-text small,
+#appRoot .kf-home-quicknav .kf-quicknav-sub .kf-quicknav-text strong,
+#appRoot .kf-home-quicknav .kf-offer-preview>b,
+#appRoot .kf-home-quicknav .kf-offer-preview>small,
+#appRoot .kf-home-quicknav .kf-offer-preview>strong,
+#appRoot .kf-home-quicknav .kf-offer-preview .eyebrow,
+#appRoot .kf-home-quicknav .kf-bulk-preview>b,
+#appRoot .kf-home-quicknav .kf-bulk-preview>small,
+#appRoot .kf-home-quicknav .kf-bulk-preview>strong,
+#appRoot .kf-home-quicknav .kf-bulk-preview .eyebrow{color:#fff!important}
+#appRoot .kf-home-quicknav .kf-quicknav-sub .kf-quicknav-text small,
+#appRoot .kf-home-quicknav .kf-offer-preview>small,
+#appRoot .kf-home-quicknav .kf-bulk-preview>small{color:#e1eee4!important}
+#appRoot .kf-home-quicknav .kf-sub-price-callout{top:18px!important;right:17px!important}
+#appRoot .kf-home-quicknav .kf-sub-price-callout small{font-size:9px!important}
+#appRoot .kf-home-quicknav .kf-sub-price-callout b{font-size:25px!important}
+#appRoot .kf-home-quicknav .kf-quicknav-sub .kf-quicknav-text{padding-right:0!important}
+
+@media(max-width:1050px){
+ #appRoot .kf-home-quicknav{grid-template-columns:repeat(3,minmax(0,1fr))!important;gap:12px!important}
+ #appRoot .kf-home-quicknav>button{height:205px!important;min-height:205px!important;max-height:205px!important}
+ #appRoot .kf-home-quicknav>button:nth-child(4),#appRoot .kf-home-quicknav>button:nth-child(5){grid-column:auto!important}
+}
+@media(max-width:700px){
+ #appRoot .kf-home-welcome-offer{grid-template-columns:1fr!important;gap:13px!important;padding:20px 17px!important}
+ #appRoot .kf-home-welcome-offer .kf-welcome-offer-copy h1{font-size:clamp(28px,7vw,36px)!important}
+ #appRoot .kf-home-welcome-offer .kf-welcome-offer-copy p{font-size:13px!important}
+ #appRoot .kf-home-quicknav{grid-template-columns:repeat(6,minmax(0,1fr))!important;gap:9px!important}
+ #appRoot .kf-home-quicknav>button,
+ #appRoot .kf-home-refined .kf-home-quicknav>button{
+   grid-column:span 2!important;height:166px!important;min-height:166px!important;max-height:166px!important;
+   padding:14px 12px!important;gap:9px!important;border-radius:16px!important;
+ }
+ #appRoot .kf-home-quicknav>button:nth-child(4){grid-column:span 3!important}
+ #appRoot .kf-home-quicknav>button:nth-child(5){grid-column:span 3!important}
+ #appRoot .kf-home-quicknav .kf-quicknav-icon,
+ #appRoot .kf-home-quicknav .kf-deal-panel-icon{width:48px!important;height:48px!important;min-width:48px!important;flex-basis:48px!important;font-size:28px!important;border-radius:14px!important}
+ #appRoot .kf-home-quicknav .kf-quicknav-text b,
+ #appRoot .kf-home-quicknav .kf-home-deal-panel>b{font-size:16px!important;line-height:1.2!important}
+ #appRoot .kf-home-quicknav .kf-quicknav-text small,
+ #appRoot .kf-home-quicknav .kf-home-deal-panel>small{font-size:11px!important;line-height:1.35!important}
+ #appRoot .kf-home-quicknav .kf-quicknav-text strong,
+ #appRoot .kf-home-quicknav .kf-home-deal-panel>strong{font-size:12px!important}
+ #appRoot .kf-home-quicknav .kf-home-deal-panel .eyebrow{font-size:8px!important}
+ #appRoot .kf-home-quicknav .kf-sub-price-callout{top:10px!important;right:10px!important}
+ #appRoot .kf-home-quicknav .kf-sub-price-callout b{font-size:19px!important}
+ #appRoot .kf-home-quicknav .kf-sub-price-callout small{font-size:7px!important}
+ #appRoot .kf-home-quicknav .kf-sub-price-callout em{font-size:8px!important}
+ #appRoot .kf-home-quicknav .kf-quicknav-sub .kf-quicknav-text{padding-top:31px!important;padding-right:0!important}
+}
+@media(max-width:380px){
+ #appRoot .kf-home-quicknav>button{height:158px!important;min-height:158px!important;max-height:158px!important;padding:11px 9px!important}
+ #appRoot .kf-home-quicknav .kf-quicknav-text b,#appRoot .kf-home-quicknav .kf-home-deal-panel>b{font-size:14px!important}
+}
+
+
+/* Final requested adjustment: move offer/bulk labels to top-right and make mobile cards full-width stacked rows */
+#appRoot .kf-home-quicknav .kf-home-deal-panel{position:relative!important;}
+#appRoot .kf-home-quicknav .kf-home-deal-panel>.eyebrow{
+  position:absolute!important;top:18px!important;right:19px!important;left:auto!important;
+  margin:0!important;text-align:right!important;white-space:nowrap!important;
+  font-size:10px!important;line-height:1.2!important;letter-spacing:.9px!important;
+}
+@media(max-width:700px){
+  #appRoot .kf-home-quicknav{display:grid!important;grid-template-columns:minmax(0,1fr)!important;gap:11px!important;}
+  #appRoot .kf-home-quicknav>button,
+  #appRoot .kf-home-refined .kf-home-quicknav>button{
+    grid-column:1/-1!important;display:grid!important;
+    grid-template-columns:56px minmax(0,1fr)!important;
+    grid-template-rows:auto auto auto!important;column-gap:14px!important;row-gap:4px!important;
+    width:100%!important;height:auto!important;min-height:132px!important;max-height:none!important;
+    padding:18px 17px!important;border-radius:17px!important;align-items:center!important;
+  }
+  #appRoot .kf-home-quicknav .kf-quicknav-icon,
+  #appRoot .kf-home-quicknav .kf-deal-panel-icon{
+    grid-column:1!important;grid-row:1/4!important;align-self:center!important;
+    width:54px!important;height:54px!important;min-width:54px!important;flex-basis:54px!important;
+    font-size:30px!important;border-radius:16px!important;margin:0!important;
+  }
+  #appRoot .kf-home-quicknav .kf-quicknav-text{
+    grid-column:2!important;grid-row:1/4!important;min-height:0!important;
+    display:flex!important;justify-content:center!important;gap:5px!important;padding:0!important;
+  }
+  #appRoot .kf-home-quicknav .kf-quicknav-text b,
+  #appRoot .kf-home-quicknav .kf-home-deal-panel>b{font-size:18px!important;line-height:1.2!important;}
+  #appRoot .kf-home-quicknav .kf-quicknav-text small,
+  #appRoot .kf-home-quicknav .kf-home-deal-panel>small{font-size:13px!important;line-height:1.4!important;}
+  #appRoot .kf-home-quicknav .kf-quicknav-text strong,
+  #appRoot .kf-home-quicknav .kf-home-deal-panel>strong{font-size:13px!important;margin-top:3px!important;padding-top:0!important;}
+  #appRoot .kf-home-quicknav .kf-home-deal-panel>.eyebrow{top:13px!important;right:15px!important;font-size:9px!important;}
+  #appRoot .kf-home-quicknav .kf-home-deal-panel>.kf-deal-panel-icon{grid-column:1!important;grid-row:1/4!important;}
+  #appRoot .kf-home-quicknav .kf-home-deal-panel>b{grid-column:2!important;grid-row:1!important;margin-top:16px!important;}
+  #appRoot .kf-home-quicknav .kf-home-deal-panel>small{grid-column:2!important;grid-row:2!important;}
+  #appRoot .kf-home-quicknav .kf-home-deal-panel>strong{grid-column:2!important;grid-row:3!important;}
+  #appRoot .kf-home-quicknav .kf-sub-price-callout{top:13px!important;right:15px!important;}
+  #appRoot .kf-home-quicknav .kf-quicknav-sub .kf-quicknav-text{padding:0!important;}
+}
+
+
+
+/* 10 Dec 2026 — mobile category cards: one consistent, polished row pattern */
+@media(max-width:700px){
+  #appRoot .kf-home-quicknav{
+    display:grid!important;
+    grid-template-columns:minmax(0,1fr)!important;
+    gap:10px!important;
+    margin:0 0 20px!important;
+  }
+  #appRoot .kf-home-quicknav>button,
+  #appRoot .kf-home-refined .kf-home-quicknav>button{
+    position:relative!important;
+    display:grid!important;
+    grid-template-columns:58px minmax(0,1fr)!important;
+    grid-template-rows:minmax(0,1fr)!important;
+    align-items:center!important;
+    column-gap:14px!important;
+    width:100%!important;
+    height:auto!important;
+    min-height:116px!important;
+    max-height:none!important;
+    padding:17px 16px!important;
+    border-radius:18px!important;
+    box-sizing:border-box!important;
+    overflow:hidden!important;
+    text-align:left!important;
+  }
+  #appRoot .kf-home-quicknav .kf-quicknav-icon,
+  #appRoot .kf-home-quicknav .kf-deal-panel-icon{
+    grid-column:1!important;
+    grid-row:1!important;
+    align-self:center!important;
+    width:56px!important;
+    height:56px!important;
+    min-width:56px!important;
+    flex:0 0 56px!important;
+    margin:0!important;
+    border-radius:16px!important;
+    font-size:29px!important;
+  }
+  #appRoot .kf-home-quicknav .kf-quicknav-text{
+    grid-column:2!important;
+    grid-row:1!important;
+    display:flex!important;
+    flex-direction:column!important;
+    align-items:flex-start!important;
+    justify-content:center!important;
+    gap:5px!important;
+    width:100%!important;
+    min-width:0!important;
+    min-height:0!important;
+    padding:0!important;
+  }
+  #appRoot .kf-home-quicknav .kf-quicknav-text b,
+  #appRoot .kf-home-quicknav .kf-home-deal-panel>b{
+    display:block!important;
+    grid-column:2!important;
+    grid-row:1!important;
+    margin:0!important;
+    padding:0!important;
+    font-size:18px!important;
+    line-height:1.2!important;
+    font-weight:850!important;
+    letter-spacing:-.2px!important;
+  }
+  #appRoot .kf-home-quicknav .kf-quicknav-text small,
+  #appRoot .kf-home-quicknav .kf-home-deal-panel>small{
+    display:block!important;
+    grid-column:2!important;
+    grid-row:1!important;
+    margin:0!important;
+    padding:0!important;
+    font-size:12.5px!important;
+    line-height:1.4!important;
+  }
+  #appRoot .kf-home-quicknav .kf-quicknav-text strong,
+  #appRoot .kf-home-quicknav .kf-home-deal-panel>strong{
+    display:flex!important;
+    grid-column:2!important;
+    grid-row:1!important;
+    align-items:center!important;
+    gap:7px!important;
+    margin:1px 0 0!important;
+    padding:0!important;
+    font-size:13px!important;
+    line-height:1.25!important;
+    font-weight:850!important;
+  }
+  /* The three dark cards share one small top-right label treatment. */
+  #appRoot .kf-home-quicknav .kf-home-deal-panel>.eyebrow{
+    position:absolute!important;
+    top:12px!important;
+    right:15px!important;
+    left:auto!important;
+    margin:0!important;
+    padding:0!important;
+    text-align:right!important;
+    white-space:nowrap!important;
+    font-size:8px!important;
+    line-height:1.2!important;
+    letter-spacing:.75px!important;
+    opacity:.9!important;
+  }
+  #appRoot .kf-home-quicknav .kf-home-deal-panel>b{margin-top:12px!important}
+  #appRoot .kf-home-quicknav .kf-home-deal-panel>small{margin-top:0!important}
+  #appRoot .kf-home-quicknav .kf-home-deal-panel>strong{margin-top:1px!important}
+  #appRoot .kf-home-quicknav .kf-sub-price-callout{
+    position:absolute!important;
+    top:11px!important;
+    right:15px!important;
+    display:flex!important;
+    flex-direction:row!important;
+    align-items:center!important;
+    justify-content:flex-end!important;
+    gap:5px!important;
+    min-width:0!important;
+    margin:0!important;
+    padding:0!important;
+    border:0!important;
+    text-align:right!important;
+    white-space:nowrap!important;
+  }
+  #appRoot .kf-home-quicknav .kf-sub-price-callout small{
+    display:none!important;
+  }
+  #appRoot .kf-home-quicknav .kf-sub-price-callout b{
+    display:inline!important;
+    font-size:14px!important;
+    line-height:1.2!important;
+    letter-spacing:0!important;
+    font-weight:900!important;
+  }
+  #appRoot .kf-home-quicknav .kf-sub-price-callout em{
+    display:inline!important;
+    font-size:9px!important;
+    line-height:1.2!important;
+    font-style:normal!important;
+  }
+  #appRoot .kf-home-quicknav .kf-quicknav-sub .kf-quicknav-text{
+    padding:12px 0 0!important;
+  }
+  #appRoot .kf-home-quicknav .kf-quicknav-sub .kf-quicknav-icon{
+    align-self:center!important;
+  }
+}
+@media(max-width:380px){
+  #appRoot .kf-home-quicknav>button,
+  #appRoot .kf-home-refined .kf-home-quicknav>button{
+    grid-template-columns:52px minmax(0,1fr)!important;
+    column-gap:11px!important;
+    min-height:112px!important;
+    padding:15px 13px!important;
+  }
+  #appRoot .kf-home-quicknav .kf-quicknav-icon,
+  #appRoot .kf-home-quicknav .kf-deal-panel-icon{
+    width:50px!important;height:50px!important;min-width:50px!important;flex-basis:50px!important;
+  }
+  #appRoot .kf-home-quicknav .kf-quicknav-text b,
+  #appRoot .kf-home-quicknav .kf-home-deal-panel>b{font-size:16px!important}
+  #appRoot .kf-home-quicknav .kf-quicknav-text small,
+  #appRoot .kf-home-quicknav .kf-home-deal-panel>small{font-size:11.5px!important}
+}
+
+
+
+/* 10 Dec 2026 — mobile card layout repair: explicit, non-overlapping grid placement */
+@media(max-width:700px){
+  #appRoot .kf-home-quicknav{
+    display:grid!important;
+    grid-template-columns:minmax(0,1fr)!important;
+    gap:10px!important;
+    margin:0 0 20px!important;
+  }
+  #appRoot .kf-home-quicknav > button,
+  #appRoot .kf-home-refined .kf-home-quicknav > button{
+    position:relative!important;
+    display:grid!important;
+    grid-template-columns:54px minmax(0,1fr)!important;
+    grid-template-rows:20px 20px 20px!important;
+    grid-auto-flow:row!important;
+    align-content:center!important;
+    align-items:center!important;
+    column-gap:14px!important;
+    row-gap:5px!important;
+    width:100%!important;
+    min-width:0!important;
+    min-height:124px!important;
+    height:124px!important;
+    max-height:none!important;
+    box-sizing:border-box!important;
+    padding:15px 16px!important;
+    border-radius:18px!important;
+    overflow:hidden!important;
+    text-align:left!important;
+  }
+  #appRoot .kf-home-quicknav .kf-quicknav-icon,
+  #appRoot .kf-home-quicknav .kf-deal-panel-icon{
+    grid-column:1!important;
+    grid-row:1 / 4!important;
+    align-self:center!important;
+    justify-self:start!important;
+    display:grid!important;
+    place-items:center!important;
+    width:52px!important;
+    height:52px!important;
+    min-width:52px!important;
+    flex:none!important;
+    margin:0!important;
+    border-radius:15px!important;
+    font-size:27px!important;
+  }
+  #appRoot .kf-home-quicknav .kf-quicknav-text{
+    grid-column:2!important;
+    grid-row:1 / 4!important;
+    display:flex!important;
+    flex-direction:column!important;
+    align-items:flex-start!important;
+    justify-content:center!important;
+    gap:5px!important;
+    width:100%!important;
+    min-width:0!important;
+    min-height:0!important;
+    margin:0!important;
+    padding:0!important;
+  }
+  #appRoot .kf-home-quicknav .kf-quicknav-text b,
+  #appRoot .kf-home-quicknav .kf-home-deal-panel > b{
+    display:block!important;
+    grid-column:2!important;
+    grid-row:1!important;
+    align-self:end!important;
+    margin:0!important;
+    padding:0!important;
+    font-size:17px!important;
+    line-height:1.2!important;
+    font-weight:850!important;
+    letter-spacing:-.2px!important;
+  }
+  #appRoot .kf-home-quicknav .kf-quicknav-text small,
+  #appRoot .kf-home-quicknav .kf-home-deal-panel > small{
+    display:block!important;
+    grid-column:2!important;
+    grid-row:2!important;
+    align-self:center!important;
+    margin:0!important;
+    padding:0!important;
+    font-size:12px!important;
+    line-height:1.35!important;
+    white-space:normal!important;
+  }
+  #appRoot .kf-home-quicknav .kf-quicknav-text strong,
+  #appRoot .kf-home-quicknav .kf-home-deal-panel > strong{
+    display:flex!important;
+    grid-column:2!important;
+    grid-row:3!important;
+    align-self:start!important;
+    align-items:center!important;
+    gap:6px!important;
+    margin:0!important;
+    padding:0!important;
+    font-size:12px!important;
+    line-height:1.25!important;
+    font-weight:850!important;
+  }
+  /* Offers and Bulk Orders use the same text column and badge position. */
+  #appRoot .kf-home-quicknav .kf-home-deal-panel{
+    grid-template-rows:20px 20px 20px!important;
+    justify-items:stretch!important;
+  }
+  #appRoot .kf-home-quicknav .kf-home-deal-panel > .eyebrow{
+    position:absolute!important;
+    top:12px!important;
+    right:14px!important;
+    left:auto!important;
+    z-index:2!important;
+    display:block!important;
+    width:auto!important;
+    margin:0!important;
+    padding:0!important;
+    font-size:8px!important;
+    line-height:1.1!important;
+    letter-spacing:.65px!important;
+    white-space:nowrap!important;
+    text-align:right!important;
+    color:#dcebdd!important;
+  }
+  #appRoot .kf-home-quicknav .kf-home-deal-panel > b{
+    grid-column:2!important;
+    grid-row:1!important;
+    margin:0!important;
+    align-self:center!important;
+    color:#fff!important;
+  }
+  #appRoot .kf-home-quicknav .kf-home-deal-panel > small{
+    grid-column:2!important;
+    grid-row:2!important;
+    color:#e2eee5!important;
+  }
+  #appRoot .kf-home-quicknav .kf-home-deal-panel > strong{
+    grid-column:2!important;
+    grid-row:3!important;
+    color:#fff!important;
+  }
+  /* Subscription discount is a floating callout, never a divider or grid column. */
+  #appRoot .kf-home-quicknav .kf-quicknav-sub{
+    position:relative!important;
+    display:grid!important;
+    grid-template-columns:54px minmax(0,1fr)!important;
+    grid-template-rows:1fr!important;
+    align-items:center!important;
+    gap:14px!important;
+    color:#fff!important;
+  }
+  #appRoot .kf-home-quicknav .kf-quicknav-sub .kf-quicknav-icon{
+    grid-column:1!important;
+    grid-row:1!important;
+  }
+  #appRoot .kf-home-quicknav .kf-quicknav-sub .kf-quicknav-text{
+    grid-column:2!important;
+    grid-row:1!important;
+    padding:0!important;
+    gap:5px!important;
+  }
+  #appRoot .kf-home-quicknav .kf-quicknav-sub .kf-quicknav-text b,
+  #appRoot .kf-home-quicknav .kf-quicknav-sub .kf-quicknav-text small,
+  #appRoot .kf-home-quicknav .kf-quicknav-sub .kf-quicknav-text strong{
+    color:#fff!important;
+  }
+  #appRoot .kf-home-quicknav .kf-sub-price-callout{
+    position:absolute!important;
+    top:12px!important;
+    right:14px!important;
+    display:flex!important;
+    flex-direction:row!important;
+    align-items:baseline!important;
+    justify-content:flex-end!important;
+    gap:4px!important;
+    min-width:0!important;
+    margin:0!important;
+    padding:0!important;
+    border:0!important;
+    border-left:0!important;
+    box-shadow:none!important;
+    background:transparent!important;
+    text-align:right!important;
+    white-space:nowrap!important;
+  }
+  #appRoot .kf-home-quicknav .kf-sub-price-callout small{display:none!important}
+  #appRoot .kf-home-quicknav .kf-sub-price-callout b{
+    display:inline!important;
+    color:#fff!important;
+    font-size:17px!important;
+    line-height:1.1!important;
+    letter-spacing:-.2px!important;
+  }
+  #appRoot .kf-home-quicknav .kf-sub-price-callout em{
+    display:inline!important;
+    color:#e1eee4!important;
+    font-size:8px!important;
+    line-height:1.1!important;
+    font-style:normal!important;
+  }
+}
+@media(max-width:380px){
+  #appRoot .kf-home-quicknav > button,
+  #appRoot .kf-home-refined .kf-home-quicknav > button{
+    grid-template-columns:50px minmax(0,1fr)!important;
+    column-gap:11px!important;
+    padding-left:13px!important;
+    padding-right:13px!important;
+  }
+  #appRoot .kf-home-quicknav .kf-quicknav-icon,
+  #appRoot .kf-home-quicknav .kf-deal-panel-icon{width:48px!important;height:48px!important;min-width:48px!important}
+  #appRoot .kf-home-quicknav .kf-quicknav-text b,
+  #appRoot .kf-home-quicknav .kf-home-deal-panel > b{font-size:16px!important}
+  #appRoot .kf-home-quicknav .kf-quicknav-text small,
+  #appRoot .kf-home-quicknav .kf-home-deal-panel > small{font-size:11px!important}
+}
+
+
+/* FINAL MOBILE HOMEPAGE CARD LAYOUT — one consistent, non-overlapping system */
+@media (max-width:700px) {
+  #appRoot .kf-home-quicknav {
+    display:grid !important;
+    grid-template-columns:minmax(0,1fr) !important;
+    gap:11px !important;
+    margin:0 0 20px !important;
+  }
+  #appRoot .kf-home-quicknav > button,
+  #appRoot .kf-home-refined .kf-home-quicknav > button {
+    position:relative !important;
+    box-sizing:border-box !important;
+    display:grid !important;
+    width:100% !important;
+    min-width:0 !important;
+    height:auto !important;
+    max-height:none !important;
+    min-height:128px !important;
+    padding:16px !important;
+    border-radius:18px !important;
+    overflow:hidden !important;
+    text-align:left !important;
+    align-items:center !important;
+    justify-content:initial !important;
+    column-gap:13px !important;
+    row-gap:0 !important;
+  }
+
+  /* Fresh Vegetables and Ready to Cook */
+  #appRoot .kf-home-quicknav > .kf-quicknav-fresh,
+  #appRoot .kf-home-quicknav > .kf-quicknav-ready {
+    grid-template-columns:54px minmax(0,1fr) !important;
+    grid-template-rows:1fr !important;
+  }
+  #appRoot .kf-home-quicknav .kf-quicknav-icon {
+    grid-column:1 !important;
+    grid-row:1 !important;
+    align-self:center !important;
+    justify-self:start !important;
+    width:52px !important;
+    height:52px !important;
+    min-width:52px !important;
+    margin:0 !important;
+    border-radius:15px !important;
+    font-size:27px !important;
+  }
+  #appRoot .kf-home-quicknav .kf-quicknav-text {
+    grid-column:2 !important;
+    grid-row:1 !important;
+    display:flex !important;
+    flex-direction:column !important;
+    align-items:flex-start !important;
+    justify-content:center !important;
+    gap:5px !important;
+    width:100% !important;
+    min-width:0 !important;
+    min-height:0 !important;
+    margin:0 !important;
+    padding:0 !important;
+    text-align:left !important;
+  }
+  #appRoot .kf-home-quicknav .kf-quicknav-text b {
+    display:block !important;
+    margin:0 !important;
+    padding:0 !important;
+    font-size:17px !important;
+    line-height:1.2 !important;
+    font-weight:850 !important;
+  }
+  #appRoot .kf-home-quicknav .kf-quicknav-text small {
+    display:block !important;
+    margin:0 !important;
+    padding:0 !important;
+    font-size:12.5px !important;
+    line-height:1.35 !important;
+    white-space:normal !important;
+  }
+  #appRoot .kf-home-quicknav .kf-quicknav-text strong {
+    display:flex !important;
+    align-items:center !important;
+    gap:6px !important;
+    margin:1px 0 0 !important;
+    padding:0 !important;
+    font-size:13px !important;
+    line-height:1.2 !important;
+    font-weight:850 !important;
+  }
+
+  /* Offers and Bulk Orders: icon column + three clearly separated text rows.
+     The eyebrow sits in its own reserved top strip, not on top of the title. */
+  #appRoot .kf-home-quicknav > .kf-home-deal-panel {
+    grid-template-columns:54px minmax(0,1fr) !important;
+    grid-template-rows:15px 22px minmax(20px,auto) 20px !important;
+    column-gap:13px !important;
+    row-gap:3px !important;
+    min-height:138px !important;
+    padding:13px 16px 14px !important;
+    align-content:center !important;
+  }
+  #appRoot .kf-home-quicknav .kf-deal-panel-icon {
+    grid-column:1 !important;
+    grid-row:1 / 5 !important;
+    align-self:center !important;
+    justify-self:start !important;
+    display:grid !important;
+    place-items:center !important;
+    width:52px !important;
+    height:52px !important;
+    min-width:52px !important;
+    margin:0 !important;
+    border-radius:15px !important;
+    font-size:27px !important;
+  }
+  #appRoot .kf-home-quicknav .kf-home-deal-panel > .eyebrow {
+    position:static !important;
+    grid-column:2 !important;
+    grid-row:1 !important;
+    display:block !important;
+    justify-self:end !important;
+    align-self:center !important;
+    width:auto !important;
+    margin:0 !important;
+    padding:0 !important;
+    font-size:8px !important;
+    line-height:1.1 !important;
+    letter-spacing:.65px !important;
+    white-space:nowrap !important;
+    text-align:right !important;
+    color:#e1eee4 !important;
+  }
+  #appRoot .kf-home-quicknav .kf-home-deal-panel > b {
+    grid-column:2 !important;
+    grid-row:2 !important;
+    display:block !important;
+    align-self:center !important;
+    margin:0 !important;
+    padding:0 !important;
+    font-size:17px !important;
+    line-height:1.2 !important;
+    font-weight:850 !important;
+    color:#fff !important;
+  }
+  #appRoot .kf-home-quicknav .kf-home-deal-panel > small {
+    grid-column:2 !important;
+    grid-row:3 !important;
+    display:block !important;
+    align-self:center !important;
+    margin:0 !important;
+    padding:0 !important;
+    font-size:12px !important;
+    line-height:1.3 !important;
+    color:#e1eee4 !important;
+    white-space:normal !important;
+  }
+  #appRoot .kf-home-quicknav .kf-home-deal-panel > strong {
+    grid-column:2 !important;
+    grid-row:4 !important;
+    display:flex !important;
+    align-self:center !important;
+    align-items:center !important;
+    gap:6px !important;
+    margin:0 !important;
+    padding:0 !important;
+    font-size:13px !important;
+    line-height:1.2 !important;
+    font-weight:850 !important;
+    color:#fff !important;
+  }
+
+  /* Subscription: same card proportions; discount gets a dedicated right column.
+     No divider and no absolutely positioned overlap with the title. */
+  #appRoot .kf-home-quicknav > .kf-quicknav-sub {
+    grid-template-columns:52px minmax(0,1fr) 100px !important;
+    grid-template-rows:1fr !important;
+    column-gap:11px !important;
+    min-height:138px !important;
+    padding:16px 14px !important;
+    color:#fff !important;
+  }
+  #appRoot .kf-home-quicknav .kf-quicknav-sub .kf-quicknav-icon {
+    grid-column:1 !important;
+    grid-row:1 !important;
+    align-self:center !important;
+    width:50px !important;
+    height:50px !important;
+    min-width:50px !important;
+  }
+  #appRoot .kf-home-quicknav .kf-quicknav-sub .kf-quicknav-text {
+    grid-column:2 !important;
+    grid-row:1 !important;
+    padding:0 !important;
+    gap:5px !important;
+  }
+  #appRoot .kf-home-quicknav .kf-quicknav-sub .kf-quicknav-text b {
+    color:#fff !important;
+    font-size:16px !important;
+    line-height:1.2 !important;
+  }
+  #appRoot .kf-home-quicknav .kf-quicknav-sub .kf-quicknav-text small {
+    color:#e1eee4 !important;
+    font-size:11px !important;
+    line-height:1.3 !important;
+  }
+  #appRoot .kf-home-quicknav .kf-quicknav-sub .kf-quicknav-text strong {
+    color:#fff !important;
+    font-size:12px !important;
+  }
+  #appRoot .kf-home-quicknav .kf-sub-price-callout {
+    position:static !important;
+    grid-column:3 !important;
+    grid-row:1 !important;
+    display:flex !important;
+    flex-direction:column !important;
+    align-items:flex-end !important;
+    justify-content:center !important;
+    gap:2px !important;
+    min-width:0 !important;
+    margin:0 !important;
+    padding:0 !important;
+    border:0 !important;
+    background:transparent !important;
+    box-shadow:none !important;
+    text-align:right !important;
+    white-space:normal !important;
+  }
+  #appRoot .kf-home-quicknav .kf-sub-price-callout small {
+    display:block !important;
+    font-size:7px !important;
+    line-height:1.1 !important;
+    letter-spacing:.45px !important;
+    color:#dcebdd !important;
+  }
+  #appRoot .kf-home-quicknav .kf-sub-price-callout b {
+    display:block !important;
+    font-size:19px !important;
+    line-height:1.05 !important;
+    letter-spacing:-.5px !important;
+    color:#fff !important;
+  }
+  #appRoot .kf-home-quicknav .kf-sub-price-callout em {
+    display:block !important;
+    font-size:8px !important;
+    line-height:1.15 !important;
+    color:#e1eee4 !important;
+    font-style:normal !important;
+  }
+}
+@media(max-width:390px) {
+  #appRoot .kf-home-quicknav > .kf-quicknav-sub {
+    grid-template-columns:48px minmax(0,1fr) 88px !important;
+    column-gap:9px !important;
+    padding-left:12px !important;
+    padding-right:12px !important;
+  }
+  #appRoot .kf-home-quicknav .kf-quicknav-sub .kf-quicknav-icon {
+    width:46px !important;height:46px !important;min-width:46px !important;
+  }
+  #appRoot .kf-home-quicknav .kf-sub-price-callout b {font-size:17px !important}
+  #appRoot .kf-home-quicknav .kf-home-deal-panel {grid-template-columns:50px minmax(0,1fr) !important}
+  #appRoot .kf-home-quicknav .kf-deal-panel-icon {width:48px !important;height:48px !important;min-width:48px !important}
+}
+
+
+
+/* KAPTRON FRESH — definitive mobile layout for the three promotional cards.
+   Use fixed, independent zones instead of the competing legacy grid rules. */
+@media (max-width: 700px) {
+  #appRoot .kf-home-quicknav > button.kf-quicknav-sub,
+  #appRoot .kf-home-quicknav > button.kf-home-deal-panel {
+    position:relative !important;
+    display:block !important;
+    box-sizing:border-box !important;
+    width:100% !important;
+    min-width:0 !important;
+    height:138px !important;
+    min-height:138px !important;
+    max-height:none !important;
+    padding:0 !important;
+    margin:0 !important;
+    overflow:hidden !important;
+    border-radius:18px !important;
+    text-align:left !important;
+    isolation:isolate !important;
+  }
+
+  /* Shared icon position: vertically centered, fixed left rail. */
+  #appRoot .kf-home-quicknav > .kf-quicknav-sub > .kf-quicknav-icon,
+  #appRoot .kf-home-quicknav > .kf-home-deal-panel > .kf-deal-panel-icon {
+    position:absolute !important;
+    left:16px !important;
+    top:50% !important;
+    transform:translateY(-50%) !important;
+    display:grid !important;
+    place-items:center !important;
+    width:52px !important;
+    height:52px !important;
+    min-width:52px !important;
+    margin:0 !important;
+    padding:0 !important;
+    border-radius:15px !important;
+    font-size:27px !important;
+    line-height:1 !important;
+    z-index:2 !important;
+  }
+
+  /* Offers and Bulk Orders: one text column with dedicated vertical rows. */
+  #appRoot .kf-home-quicknav > .kf-home-deal-panel > .eyebrow {
+    position:absolute !important;
+    top:14px !important;
+    right:15px !important;
+    left:auto !important;
+    display:block !important;
+    width:auto !important;
+    max-width:calc(100% - 92px) !important;
+    margin:0 !important;
+    padding:0 !important;
+    text-align:right !important;
+    white-space:nowrap !important;
+    font-size:8px !important;
+    line-height:1.2 !important;
+    letter-spacing:.65px !important;
+    color:#e5f0e7 !important;
+    z-index:3 !important;
+  }
+  #appRoot .kf-home-quicknav > .kf-home-deal-panel > b {
+    position:absolute !important;
+    top:43px !important;
+    left:82px !important;
+    right:14px !important;
+    display:block !important;
+    width:auto !important;
+    margin:0 !important;
+    padding:0 !important;
+    text-align:left !important;
+    font-size:18px !important;
+    line-height:1.2 !important;
+    font-weight:850 !important;
+    color:#fff !important;
+  }
+  #appRoot .kf-home-quicknav > .kf-home-deal-panel > small {
+    position:absolute !important;
+    top:68px !important;
+    left:82px !important;
+    right:14px !important;
+    display:block !important;
+    width:auto !important;
+    margin:0 !important;
+    padding:0 !important;
+    text-align:left !important;
+    white-space:normal !important;
+    font-size:12px !important;
+    line-height:1.35 !important;
+    color:#e5f0e7 !important;
+  }
+  #appRoot .kf-home-quicknav > .kf-home-deal-panel > strong {
+    position:absolute !important;
+    top:101px !important;
+    left:82px !important;
+    right:14px !important;
+    display:flex !important;
+    align-items:center !important;
+    gap:6px !important;
+    width:auto !important;
+    margin:0 !important;
+    padding:0 !important;
+    text-align:left !important;
+    white-space:normal !important;
+    font-size:13px !important;
+    line-height:1.2 !important;
+    font-weight:850 !important;
+    color:#fff !important;
+  }
+  #appRoot .kf-home-quicknav > .kf-home-deal-panel > strong i {
+    font-style:normal !important;
+    font-size:17px !important;
+  }
+
+  /* Subscription: same icon rail and text alignment. Discount sits in its own
+     compact top-right zone; the title and copy start below it, never beside it. */
+  #appRoot .kf-home-quicknav > .kf-quicknav-sub > .kf-quicknav-text {
+    position:absolute !important;
+    top:54px !important;
+    left:82px !important;
+    right:14px !important;
+    display:flex !important;
+    flex-direction:column !important;
+    align-items:flex-start !important;
+    justify-content:flex-start !important;
+    gap:5px !important;
+    width:auto !important;
+    min-width:0 !important;
+    min-height:0 !important;
+    margin:0 !important;
+    padding:0 !important;
+    text-align:left !important;
+  }
+  #appRoot .kf-home-quicknav > .kf-quicknav-sub > .kf-quicknav-text b {
+    display:block !important;
+    position:static !important;
+    margin:0 !important;
+    padding:0 !important;
+    font-size:18px !important;
+    line-height:1.2 !important;
+    color:#fff !important;
+  }
+  #appRoot .kf-home-quicknav > .kf-quicknav-sub > .kf-quicknav-text small {
+    display:block !important;
+    position:static !important;
+    margin:0 !important;
+    padding:0 !important;
+    font-size:12px !important;
+    line-height:1.3 !important;
+    color:#e5f0e7 !important;
+  }
+  #appRoot .kf-home-quicknav > .kf-quicknav-sub > .kf-quicknav-text strong {
+    display:flex !important;
+    position:static !important;
+    align-items:center !important;
+    gap:6px !important;
+    margin:1px 0 0 !important;
+    padding:0 !important;
+    font-size:13px !important;
+    line-height:1.2 !important;
+    color:#fff !important;
+  }
+  #appRoot .kf-home-quicknav > .kf-quicknav-sub > .kf-sub-price-callout {
+    position:absolute !important;
+    top:10px !important;
+    right:15px !important;
+    left:auto !important;
+    display:flex !important;
+    flex-direction:row !important;
+    align-items:baseline !important;
+    justify-content:flex-end !important;
+    gap:5px !important;
+    width:auto !important;
+    min-width:0 !important;
+    margin:0 !important;
+    padding:0 !important;
+    border:0 !important;
+    border-left:0 !important;
+    background:transparent !important;
+    box-shadow:none !important;
+    text-align:right !important;
+    white-space:nowrap !important;
+  }
+  #appRoot .kf-home-quicknav > .kf-quicknav-sub > .kf-sub-price-callout small {
+    display:none !important;
+  }
+  #appRoot .kf-home-quicknav > .kf-quicknav-sub > .kf-sub-price-callout b {
+    display:inline !important;
+    margin:0 !important;
+    padding:0 !important;
+    font-size:21px !important;
+    line-height:1.1 !important;
+    color:#fff !important;
+  }
+  #appRoot .kf-home-quicknav > .kf-quicknav-sub > .kf-sub-price-callout em {
+    display:inline !important;
+    margin:0 !important;
+    padding:0 !important;
+    font-size:9px !important;
+    line-height:1.1 !important;
+    font-style:normal !important;
+    color:#e5f0e7 !important;
+  }
+}
+
+@media (max-width:380px) {
+  #appRoot .kf-home-quicknav > button.kf-quicknav-sub,
+  #appRoot .kf-home-quicknav > button.kf-home-deal-panel {
+    height:142px !important;
+    min-height:142px !important;
+  }
+  #appRoot .kf-home-quicknav > .kf-home-deal-panel > b { top:44px !important; }
+  #appRoot .kf-home-quicknav > .kf-home-deal-panel > small { top:69px !important; }
+  #appRoot .kf-home-quicknav > .kf-home-deal-panel > strong { top:104px !important; }
+  #appRoot .kf-home-quicknav > .kf-quicknav-sub > .kf-quicknav-text { top:56px !important; }
+  #appRoot .kf-home-quicknav > .kf-quicknav-sub > .kf-sub-price-callout b { font-size:20px !important; }
+}
+
+
+
+/* KAPTRON FRESH — unified homepage category cards (10 Dec 2026)
+   One shared left-aligned content grid for all five navigation cards. */
+#appRoot .kf-home-quicknav{
+  display:grid!important;
+  grid-template-columns:repeat(5,minmax(0,1fr))!important;
+  gap:12px!important;
+  align-items:stretch!important;
+  margin:0 0 20px!important;
+}
+#appRoot .kf-home-quicknav > button{
+  position:relative!important;
+  box-sizing:border-box!important;
+  display:grid!important;
+  grid-template-columns:48px minmax(0,1fr)!important;
+  grid-template-rows:16px 23px minmax(30px,auto) 20px!important;
+  grid-auto-flow:row!important;
+  align-content:center!important;
+  align-items:center!important;
+  justify-items:stretch!important;
+  column-gap:12px!important;
+  row-gap:3px!important;
+  width:100%!important;
+  min-width:0!important;
+  min-height:166px!important;
+  height:166px!important;
+  max-height:none!important;
+  margin:0!important;
+  padding:15px 13px!important;
+  border:1px solid #dce7d6!important;
+  border-radius:18px!important;
+  overflow:hidden!important;
+  text-align:left!important;
+  box-shadow:0 5px 18px rgba(23,63,43,.07)!important;
+  cursor:pointer!important;
+}
+#appRoot .kf-home-quicknav > .kf-quicknav-fresh,
+#appRoot .kf-home-quicknav > .kf-quicknav-ready{
+  background:#fff!important;
+  border-color:#e0e8dc!important;
+}
+#appRoot .kf-home-quicknav > .kf-quicknav-sub,
+#appRoot .kf-home-quicknav > .kf-home-deal-panel{
+  background:linear-gradient(135deg,#123d2b 0%,#1d6845 100%)!important;
+  border-color:#174b34!important;
+  color:#fff!important;
+}
+#appRoot .kf-home-quicknav .kf-quicknav-icon,
+#appRoot .kf-home-quicknav .kf-deal-panel-icon{
+  position:static!important;
+  grid-column:1!important;
+  grid-row:1 / 5!important;
+  align-self:center!important;
+  justify-self:start!important;
+  display:grid!important;
+  place-items:center!important;
+  width:48px!important;
+  height:48px!important;
+  min-width:48px!important;
+  margin:0!important;
+  padding:0!important;
+  border-radius:14px!important;
+  background:#edf4e8!important;
+  font-size:25px!important;
+  line-height:1!important;
+}
+#appRoot .kf-home-quicknav .kf-quicknav-text{
+  position:static!important;
+  grid-column:2!important;
+  grid-row:2 / 5!important;
+  display:flex!important;
+  flex-direction:column!important;
+  align-items:flex-start!important;
+  justify-content:center!important;
+  gap:5px!important;
+  width:100%!important;
+  min-width:0!important;
+  min-height:0!important;
+  margin:0!important;
+  padding:0!important;
+  text-align:left!important;
+}
+#appRoot .kf-home-quicknav .kf-quicknav-text b,
+#appRoot .kf-home-quicknav > .kf-home-deal-panel > b{
+  position:static!important;
+  display:block!important;
+  grid-column:2!important;
+  grid-row:2!important;
+  align-self:center!important;
+  width:auto!important;
+  margin:0!important;
+  padding:0!important;
+  color:#173f2b!important;
+  font-size:16px!important;
+  font-weight:850!important;
+  line-height:1.2!important;
+  letter-spacing:-.15px!important;
+  text-align:left!important;
+  white-space:normal!important;
+}
+#appRoot .kf-home-quicknav .kf-quicknav-text small,
+#appRoot .kf-home-quicknav > .kf-home-deal-panel > small{
+  position:static!important;
+  display:block!important;
+  grid-column:2!important;
+  grid-row:3!important;
+  align-self:center!important;
+  width:auto!important;
+  margin:0!important;
+  padding:0!important;
+  color:#68786d!important;
+  font-size:11px!important;
+  font-weight:500!important;
+  line-height:1.35!important;
+  text-align:left!important;
+  white-space:normal!important;
+}
+#appRoot .kf-home-quicknav .kf-quicknav-text strong,
+#appRoot .kf-home-quicknav > .kf-home-deal-panel > strong{
+  position:static!important;
+  display:flex!important;
+  grid-column:2!important;
+  grid-row:4!important;
+  align-self:center!important;
+  align-items:center!important;
+  justify-content:flex-start!important;
+  gap:5px!important;
+  width:auto!important;
+  margin:0!important;
+  padding:0!important;
+  color:#17613d!important;
+  font-size:12px!important;
+  font-weight:850!important;
+  line-height:1.2!important;
+  text-align:left!important;
+  white-space:normal!important;
+}
+#appRoot .kf-home-quicknav .kf-quicknav-text strong i,
+#appRoot .kf-home-quicknav > .kf-home-deal-panel > strong i{
+  font-style:normal!important;
+  font-size:16px!important;
+}
+#appRoot .kf-home-quicknav > .kf-quicknav-sub .kf-quicknav-icon,
+#appRoot .kf-home-quicknav > .kf-home-deal-panel .kf-deal-panel-icon{
+  background:rgba(255,255,255,.15)!important;
+  color:#fff!important;
+}
+#appRoot .kf-home-quicknav > .kf-quicknav-sub .kf-quicknav-text b,
+#appRoot .kf-home-quicknav > .kf-quicknav-sub .kf-quicknav-text small,
+#appRoot .kf-home-quicknav > .kf-quicknav-sub .kf-quicknav-text strong,
+#appRoot .kf-home-quicknav > .kf-home-deal-panel > b,
+#appRoot .kf-home-quicknav > .kf-home-deal-panel > small,
+#appRoot .kf-home-quicknav > .kf-home-deal-panel > strong{
+  color:#fff!important;
+}
+#appRoot .kf-home-quicknav > .kf-home-deal-panel > .eyebrow{
+  position:absolute!important;
+  top:12px!important;
+  right:13px!important;
+  left:auto!important;
+  z-index:2!important;
+  display:block!important;
+  width:auto!important;
+  margin:0!important;
+  padding:0!important;
+  color:#dcebdd!important;
+  font-size:7px!important;
+  font-weight:850!important;
+  line-height:1.15!important;
+  letter-spacing:.45px!important;
+  text-align:right!important;
+  white-space:nowrap!important;
+}
+#appRoot .kf-home-quicknav .kf-sub-price-callout{
+  position:absolute!important;
+  top:10px!important;
+  right:12px!important;
+  left:auto!important;
+  z-index:2!important;
+  display:flex!important;
+  flex-direction:column!important;
+  align-items:flex-end!important;
+  justify-content:flex-start!important;
+  gap:1px!important;
+  width:auto!important;
+  min-width:0!important;
+  margin:0!important;
+  padding:0!important;
+  border:0!important;
+  border-left:0!important;
+  border-radius:0!important;
+  background:transparent!important;
+  box-shadow:none!important;
+  text-align:right!important;
+  white-space:nowrap!important;
+}
+#appRoot .kf-home-quicknav .kf-sub-price-callout small{
+  display:block!important;
+  margin:0!important;
+  color:#e1eee4!important;
+  font-size:7px!important;
+  font-weight:850!important;
+  line-height:1.1!important;
+  letter-spacing:.45px!important;
+}
+#appRoot .kf-home-quicknav .kf-sub-price-callout b{
+  display:block!important;
+  margin:0!important;
+  color:#fff!important;
+  font-size:17px!important;
+  line-height:1.05!important;
+  letter-spacing:-.2px!important;
+}
+#appRoot .kf-home-quicknav .kf-sub-price-callout em{
+  display:block!important;
+  margin:0!important;
+  color:#e1eee4!important;
+  font-size:7px!important;
+  line-height:1.1!important;
+  font-style:normal!important;
+}
+@media(max-width:1050px) and (min-width:701px){
+  #appRoot .kf-home-quicknav{gap:9px!important}
+  #appRoot .kf-home-quicknav > button{padding:14px 10px!important;grid-template-columns:42px minmax(0,1fr)!important;column-gap:9px!important}
+  #appRoot .kf-home-quicknav .kf-quicknav-icon,
+  #appRoot .kf-home-quicknav .kf-deal-panel-icon{width:42px!important;height:42px!important;min-width:42px!important;font-size:22px!important}
+  #appRoot .kf-home-quicknav .kf-quicknav-text b,
+  #appRoot .kf-home-quicknav > .kf-home-deal-panel > b{font-size:14px!important}
+  #appRoot .kf-home-quicknav .kf-quicknav-text small,
+  #appRoot .kf-home-quicknav > .kf-home-deal-panel > small{font-size:10px!important}
+}
+@media(max-width:700px){
+  #appRoot .kf-home-quicknav{grid-template-columns:minmax(0,1fr)!important;gap:10px!important;margin:0 0 20px!important}
+  #appRoot .kf-home-quicknav > button{
+    grid-template-columns:54px minmax(0,1fr)!important;
+    grid-template-rows:16px 23px minmax(24px,auto) 20px!important;
+    column-gap:13px!important;
+    row-gap:3px!important;
+    min-height:126px!important;
+    height:126px!important;
+    padding:13px 16px!important;
+    border-radius:18px!important;
+  }
+  #appRoot .kf-home-quicknav .kf-quicknav-icon,
+  #appRoot .kf-home-quicknav .kf-deal-panel-icon{width:50px!important;height:50px!important;min-width:50px!important;font-size:26px!important}
+  #appRoot .kf-home-quicknav .kf-quicknav-text b,
+  #appRoot .kf-home-quicknav > .kf-home-deal-panel > b{font-size:17px!important}
+  #appRoot .kf-home-quicknav .kf-quicknav-text small,
+  #appRoot .kf-home-quicknav > .kf-home-deal-panel > small{font-size:12px!important}
+  #appRoot .kf-home-quicknav .kf-quicknav-text strong,
+  #appRoot .kf-home-quicknav > .kf-home-deal-panel > strong{font-size:13px!important}
+  #appRoot .kf-home-quicknav > .kf-quicknav-sub .kf-quicknav-text{grid-row:2 / 5!important}
+  #appRoot .kf-home-quicknav .kf-sub-price-callout{top:9px!important;right:15px!important}
+  #appRoot .kf-home-quicknav .kf-sub-price-callout b{font-size:18px!important}
+  #appRoot .kf-home-quicknav > .kf-home-deal-panel > .eyebrow{top:11px!important;right:15px!important;font-size:8px!important}
+}
+@media(max-width:380px){
+  #appRoot .kf-home-quicknav > button{padding-left:13px!important;padding-right:13px!important;column-gap:11px!important}
+  #appRoot .kf-home-quicknav .kf-quicknav-icon,
+  #appRoot .kf-home-quicknav .kf-deal-panel-icon{width:46px!important;height:46px!important;min-width:46px!important}
+  #appRoot .kf-home-quicknav .kf-quicknav-text b,
+  #appRoot .kf-home-quicknav > .kf-home-deal-panel > b{font-size:16px!important}
+}
+
+
+/* Final cascade guard: normalize the three differently-marked cards to the same text rail. */
+#appRoot .kf-home-quicknav > button.kf-quicknav-fresh > span.kf-quicknav-text,
+#appRoot .kf-home-quicknav > button.kf-quicknav-ready > span.kf-quicknav-text,
+#appRoot .kf-home-quicknav > button.kf-quicknav-sub > span.kf-quicknav-text{
+  position:static!important;
+  grid-column:2!important;
+  grid-row:2 / 5!important;
+  display:flex!important;
+  flex-direction:column!important;
+  align-items:flex-start!important;
+  justify-content:center!important;
+  width:100%!important;
+  min-width:0!important;
+  margin:0!important;
+  padding:0!important;
+  text-align:left!important;
+}
+#appRoot .kf-home-quicknav > button.kf-quicknav-fresh .kf-quicknav-text > *,
+#appRoot .kf-home-quicknav > button.kf-quicknav-ready .kf-quicknav-text > *,
+#appRoot .kf-home-quicknav > button.kf-quicknav-sub .kf-quicknav-text > *{
+  width:100%!important;
+  text-align:left!important;
+  align-self:flex-start!important;
+}
+#appRoot .kf-home-quicknav > button.kf-quicknav-sub > span.kf-quicknav-icon,
+#appRoot .kf-home-quicknav > button.kf-home-deal-panel > span.kf-deal-panel-icon{
+  position:static!important;
+  grid-column:1!important;
+  grid-row:1 / 5!important;
+  align-self:center!important;
+  justify-self:start!important;
+  margin:0!important;
+}
+#appRoot .kf-home-quicknav > button.kf-home-deal-panel{
+  box-sizing:border-box!important;
+  width:100%!important;
+  max-width:100%!important;
+  display:grid!important;
+  grid-template-columns:48px minmax(0,1fr)!important;
+  grid-template-rows:16px 23px minmax(30px,auto) 20px!important;
+  align-content:center!important;
+  align-items:center!important;
+  justify-items:stretch!important;
+  column-gap:12px!important;
+  row-gap:3px!important;
+  min-width:0!important;
+  height:166px!important;
+  min-height:166px!important;
+  padding:15px 13px!important;
+  text-align:left!important;
+}
+#appRoot .kf-home-quicknav > button.kf-home-deal-panel > .eyebrow{
+  position:absolute!important;
+  top:12px!important;
+  right:13px!important;
+  left:auto!important;
+  grid-column:auto!important;
+  grid-row:auto!important;
+  width:auto!important;
+  text-align:right!important;
+}
+#appRoot .kf-home-quicknav > button.kf-home-deal-panel > b{
+  position:static!important;
+  grid-column:2!important;
+  grid-row:2!important;
+  width:100%!important;
+  margin:0!important;
+  text-align:left!important;
+  justify-self:stretch!important;
+}
+#appRoot .kf-home-quicknav > button.kf-home-deal-panel > small{
+  position:static!important;
+  grid-column:2!important;
+  grid-row:3!important;
+  width:100%!important;
+  margin:0!important;
+  text-align:left!important;
+  justify-self:stretch!important;
+}
+#appRoot .kf-home-quicknav > button.kf-home-deal-panel > strong{
+  position:static!important;
+  grid-column:2!important;
+  grid-row:4!important;
+  width:100%!important;
+  margin:0!important;
+  text-align:left!important;
+  justify-self:stretch!important;
+  justify-content:flex-start!important;
+}
+#appRoot .kf-home-quicknav > button.kf-quicknav-sub > span.kf-sub-price-callout{
+  position:absolute!important;
+  top:10px!important;
+  right:12px!important;
+  left:auto!important;
+  grid-column:auto!important;
+  grid-row:auto!important;
+  width:auto!important;
+  border:0!important;
+  background:transparent!important;
+  box-shadow:none!important;
+}
+@media(max-width:700px){
+  #appRoot .kf-home-quicknav > button.kf-home-deal-panel{
+    height:126px!important;
+    min-height:126px!important;
+    grid-template-columns:54px minmax(0,1fr)!important;
+    grid-template-rows:16px 23px minmax(24px,auto) 20px!important;
+    column-gap:13px!important;
+    row-gap:3px!important;
+    padding:13px 16px!important;
+  }
+  #appRoot .kf-home-quicknav > button.kf-home-deal-panel > .kf-deal-panel-icon,
+  #appRoot .kf-home-quicknav > button.kf-quicknav-sub > .kf-quicknav-icon{
+    width:50px!important;height:50px!important;min-width:50px!important;
+  }
+  #appRoot .kf-home-quicknav > button.kf-home-deal-panel > .eyebrow{top:11px!important;right:15px!important}
+  #appRoot .kf-home-quicknav > button.kf-quicknav-sub > .kf-sub-price-callout{top:9px!important;right:15px!important}
+}
+@media(max-width:380px){
+  #appRoot .kf-home-quicknav > button.kf-home-deal-panel{padding-left:13px!important;padding-right:13px!important;column-gap:11px!important}
+}
+
+
+/* Final parent reset for all category cards — includes subscription wrapper. */
+#appRoot .kf-home-quicknav > button.kf-quicknav-fresh,
+#appRoot .kf-home-quicknav > button.kf-quicknav-ready,
+#appRoot .kf-home-quicknav > button.kf-quicknav-sub,
+#appRoot .kf-home-quicknav > button.kf-home-deal-panel{
+  box-sizing:border-box!important;
+  display:grid!important;
+  width:100%!important;
+  max-width:100%!important;
+  min-width:0!important;
+  grid-template-columns:48px minmax(0,1fr)!important;
+  grid-template-rows:16px 23px minmax(30px,auto) 20px!important;
+  align-content:center!important;
+  align-items:center!important;
+  justify-items:stretch!important;
+  column-gap:12px!important;
+  row-gap:3px!important;
+  height:166px!important;
+  min-height:166px!important;
+  padding:15px 13px!important;
+  text-align:left!important;
+}
+#appRoot .kf-home-quicknav > button.kf-quicknav-fresh,
+#appRoot .kf-home-quicknav > button.kf-quicknav-ready,
+#appRoot .kf-home-quicknav > button.kf-quicknav-sub{
+  position:relative!important;
+}
+#appRoot .kf-home-quicknav > button.kf-quicknav-sub > span.kf-quicknav-icon{
+  position:static!important;grid-column:1!important;grid-row:1 / 5!important;align-self:center!important;
+}
+#appRoot .kf-home-quicknav > button.kf-quicknav-sub > span.kf-quicknav-text{
+  position:static!important;grid-column:2!important;grid-row:2 / 5!important;
+  display:flex!important;flex-direction:column!important;align-items:flex-start!important;justify-content:center!important;
+  width:100%!important;height:auto!important;min-width:0!important;min-height:0!important;margin:0!important;padding:0!important;text-align:left!important;
+}
+#appRoot .kf-home-quicknav > button.kf-quicknav-sub > span.kf-quicknav-text b,
+#appRoot .kf-home-quicknav > button.kf-quicknav-sub > span.kf-quicknav-text small,
+#appRoot .kf-home-quicknav > button.kf-quicknav-sub > span.kf-quicknav-text strong{
+  position:static!important;width:100%!important;margin:0!important;text-align:left!important;align-self:flex-start!important;
+}
+#appRoot .kf-home-quicknav > button.kf-quicknav-sub > span.kf-sub-price-callout{
+  position:absolute!important;top:10px!important;right:12px!important;left:auto!important;bottom:auto!important;
+  display:flex!important;flex-direction:column!important;align-items:flex-end!important;justify-content:flex-start!important;
+  width:auto!important;height:auto!important;min-width:0!important;min-height:0!important;align-self:start!important;
+  margin:0!important;padding:0!important;border:0!important;background:transparent!important;box-shadow:none!important;
+}
+#appRoot .kf-home-quicknav > button.kf-home-deal-panel{
+  grid-template-columns:48px minmax(0,1fr)!important;
+}
+#appRoot .kf-home-quicknav > button.kf-home-deal-panel > span.kf-deal-panel-icon{
+  position:static!important;grid-column:1!important;grid-row:1 / 5!important;align-self:center!important;
+}
+#appRoot .kf-home-quicknav > button.kf-home-deal-panel > b{position:static!important;grid-column:2!important;grid-row:2!important;width:100%!important;text-align:left!important}
+#appRoot .kf-home-quicknav > button.kf-home-deal-panel > small{position:static!important;grid-column:2!important;grid-row:3!important;width:100%!important;text-align:left!important}
+#appRoot .kf-home-quicknav > button.kf-home-deal-panel > strong{position:static!important;grid-column:2!important;grid-row:4!important;width:100%!important;text-align:left!important;justify-content:flex-start!important}
+@media(max-width:700px){
+ #appRoot .kf-home-quicknav > button.kf-quicknav-fresh,
+ #appRoot .kf-home-quicknav > button.kf-quicknav-ready,
+ #appRoot .kf-home-quicknav > button.kf-quicknav-sub,
+ #appRoot .kf-home-quicknav > button.kf-home-deal-panel{
+  grid-template-columns:54px minmax(0,1fr)!important;grid-template-rows:16px 23px minmax(24px,auto) 20px!important;
+  column-gap:13px!important;row-gap:3px!important;height:126px!important;min-height:126px!important;padding:13px 16px!important;
+ }
+ #appRoot .kf-home-quicknav > button.kf-quicknav-fresh .kf-quicknav-text,
+ #appRoot .kf-home-quicknav > button.kf-quicknav-ready .kf-quicknav-text{grid-column:2!important;grid-row:2 / 5!important;text-align:left!important}
+ #appRoot .kf-home-quicknav > button.kf-quicknav-fresh .kf-quicknav-text > *,
+ #appRoot .kf-home-quicknav > button.kf-quicknav-ready .kf-quicknav-text > *{width:100%!important;text-align:left!important}
+ #appRoot .kf-home-quicknav > button.kf-quicknav-sub > span.kf-quicknav-icon,
+ #appRoot .kf-home-quicknav > button.kf-home-deal-panel > span.kf-deal-panel-icon{width:50px!important;height:50px!important;min-width:50px!important}
+ #appRoot .kf-home-quicknav > button.kf-quicknav-sub > span.kf-sub-price-callout{top:9px!important;right:15px!important}
+ #appRoot .kf-home-quicknav > button.kf-home-deal-panel > .eyebrow{top:11px!important;right:15px!important}
+}
+
+
+/* Ensure every category tile occupies exactly one grid track. */
+#appRoot .kf-home-quicknav > button.kf-quicknav-fresh,
+#appRoot .kf-home-quicknav > button.kf-quicknav-ready,
+#appRoot .kf-home-quicknav > button.kf-quicknav-sub,
+#appRoot .kf-home-quicknav > button.kf-home-deal-panel{
+  grid-column:auto!important;
+  justify-self:stretch!important;
+}
+@media(max-width:700px){
+  #appRoot .kf-home-quicknav > button.kf-quicknav-fresh,
+  #appRoot .kf-home-quicknav > button.kf-quicknav-ready,
+  #appRoot .kf-home-quicknav > button.kf-quicknav-sub,
+  #appRoot .kf-home-quicknav > button.kf-home-deal-panel{
+    grid-column:1 / -1!important;
+    width:100%!important;
+    max-width:100%!important;
+  }
+}
+
+
+/* 10 Dec 2026 — align all five homepage tile icons on the vertical centre line */
+@media (max-width:700px){
+  #appRoot .kf-home-quicknav > button.kf-quicknav-fresh,
+  #appRoot .kf-home-quicknav > button.kf-quicknav-ready,
+  #appRoot .kf-home-quicknav > button.kf-quicknav-sub,
+  #appRoot .kf-home-quicknav > button.kf-home-deal-panel{
+    align-items:stretch!important;
+  }
+  #appRoot .kf-home-quicknav > button.kf-quicknav-fresh > .kf-quicknav-icon,
+  #appRoot .kf-home-quicknav > button.kf-quicknav-ready > .kf-quicknav-icon,
+  #appRoot .kf-home-quicknav > button.kf-quicknav-sub > .kf-quicknav-icon,
+  #appRoot .kf-home-quicknav > button.kf-home-deal-panel > .kf-deal-panel-icon{
+    grid-column:1!important;
+    grid-row:1 / -1!important;
+    align-self:center!important;
+    justify-self:start!important;
+    position:static!important;
+    margin:0!important;
+    transform:none!important;
+  }
+  #appRoot .kf-home-quicknav > button.kf-home-deal-panel > .kf-deal-panel-icon{
+    display:grid!important;
+    place-items:center!important;
+  }
+}
+
+/* Desktop-only compact six-column subscription vegetable picker. Mobile grid rules remain unchanged. */
+@media (min-width: 1001px){
+  .sub-vegetable-grid{grid-template-columns:repeat(6,minmax(0,1fr))!important;gap:10px!important;align-items:stretch}
+  .sub-vegetable-grid>.product{min-width:0;min-height:0!important;height:auto!important;padding:10px!important;border-radius:13px!important;justify-content:flex-start!important;gap:0!important}
+  .sub-vegetable-grid>.product>div:first-child{flex:0 0 auto;min-width:0}
+  .sub-vegetable-grid>.product .product-image-wrap{height:104px!important;min-height:104px!important;padding:7px!important;margin:0!important}
+  .sub-vegetable-grid>.product h3{font-size:13px!important;line-height:1.25!important;min-height:0!important;margin:7px 0 3px!important}
+  .sub-vegetable-grid>.product small{font-size:11px}
+  .sub-vegetable-grid>.product .prodrow{gap:5px!important;align-items:center;min-height:38px!important;margin-top:10px!important;padding-top:8px!important}
+  .sub-vegetable-grid>.product .qty{gap:3px}
+  .sub-vegetable-grid>.product .qty button{width:27px;height:28px;font-size:16px}
+}
+
+/* Cart page responsive layout: desktop two-column, mobile single-column */
+.cart-layout{
+  display:grid;
+  grid-template-columns:minmax(0,1.55fr) minmax(260px,.85fr);
+  gap:22px;
+  align-items:start;
+}
+.cart-main{min-width:0;display:grid;gap:18px}
+.cart-items,.cart-delivery,.cart-summary{min-width:0;width:100%;box-sizing:border-box}
+.cart-product-line{display:grid!important;grid-template-columns:minmax(0,1fr) auto;align-items:center;gap:12px!important}
+.cart-product-info{min-width:0;overflow-wrap:anywhere}
+.cart-product-info small{display:inline-block}
+.cart-product-actions{display:flex;align-items:center;justify-content:flex-end;gap:10px;min-width:0}
+.cart-product-price{min-width:52px;text-align:right;white-space:nowrap}
+.cart-product-remove{border:0;background:transparent;color:#888;cursor:pointer;padding:8px;flex:0 0 auto}
+.cart-summary .line{align-items:flex-start;gap:12px}
+.cart-summary .line span{min-width:0}
+.cart-summary .line b{white-space:nowrap;text-align:right}
+.cart-delivery .grid{min-width:0}
+.cart-delivery label{min-width:0}
+.cart-delivery input,.cart-delivery textarea,.cart-delivery select{box-sizing:border-box;max-width:100%}
+@media(max-width:760px){
+  .cart-layout,.checkout-layout{
+    display:grid!important;
+    grid-template-columns:minmax(0,1fr)!important;
+    gap:14px!important;
+    width:100%!important;
+    min-width:0!important;
+  }
+  .cart-main{grid-column:1;display:grid;grid-template-columns:minmax(0,1fr);gap:14px}
+  .cart-items,.cart-delivery,.cart-summary{
+    grid-column:1;
+    width:100%!important;
+    min-width:0!important;
+    max-width:100%!important;
+    padding:16px!important;
+    margin:0!important;
+  }
+  .cart-summary{order:2}
+  .cart-product-line{
+    grid-template-columns:minmax(0,1fr) auto!important;
+    gap:8px!important;
+    padding:12px 0!important;
+  }
+  .cart-product-info{font-size:14px;line-height:1.35}
+  .cart-product-info small{font-size:11px;line-height:1.35}
+  .cart-product-actions{gap:7px}
+  .cart-product-price{min-width:42px;font-size:13px}
+  .cart-product-remove{padding:6px}
+  .cart-delivery .grid{grid-template-columns:minmax(0,1fr)!important;gap:11px!important}
+  .cart-delivery .grid>*{grid-column:1!important;min-width:0!important}
+  .cart-delivery input,.cart-delivery textarea,.cart-delivery select{
+    width:100%!important;min-width:0!important;
+  }
+  .cart-summary h2,.cart-items h2,.cart-delivery h2{font-size:21px;line-height:1.2}
+  .cart-summary .line{font-size:13px;padding:10px 0}
+}
+@media(max-width:380px){
+  .cart-items,.cart-delivery,.cart-summary{padding:13px!important}
+  .cart-product-line{grid-template-columns:minmax(0,1fr)!important;gap:8px!important}
+  .cart-product-actions{justify-content:flex-start}
+}
+
+</style>
+<style>
+
+/* Cart delivery-location controls */
+.cart-location-tools{display:flex;flex-direction:column;align-items:flex-start;gap:8px}
+.cart-location-tools #chkLocationStatus{font-size:13px;line-height:1.45}
+.cart-location-tools label{width:100%}
+
+/* Tap-friendly customer review star rating */
+.review-rating-field{border:0;padding:0;margin:4px 0 18px;min-width:0}
+.review-rating-field legend{font-weight:750;color:#24352a;margin-bottom:8px}
+.review-star-picker{display:flex;align-items:center;gap:7px}
+.review-star-picker .rating-star{appearance:none;border:0;background:#f0f3eb;color:#9ba59a;border-radius:12px;width:46px;height:46px;font-size:31px;line-height:1;cursor:pointer;transition:transform .15s ease,background .15s ease,color .15s ease}
+.review-star-picker .rating-star.is-active{background:#fff4c7;color:#e3a400}
+.review-star-picker .rating-star:active{transform:scale(.94)}
+.review-star-picker .rating-star:focus-visible{outline:3px solid #78b957;outline-offset:2px}
+.review-rating-hint{display:block;margin-top:7px;color:#657267;font-size:13px;font-weight:650}
+@media(max-width:700px){
+ .review-star-picker{gap:9px}
+ .review-star-picker .rating-star{width:48px;height:48px;font-size:32px}
+}
+.location-accuracy{flex:0 0 auto;padding:10px 12px;border-radius:11px;background:#f1f6ed;color:#38523f;font-size:12px;line-height:1.45}
+@media(max-width:700px){
+}
 </style>
 </head>
 <body>
@@ -1743,16 +3453,15 @@ input[type=radio]:checked+label,input[type=checkbox]:checked+label{background:#e
       { id: 'bottle-gourd', name: 'Bottle Gourd (Lauki)', pack: '1 piece', price: 35, cat: 'fresh' },
       { id: 'cucumber', name: 'Cucumber (Kheera)', pack: '500 g', price: 25, cat: 'fresh' },
       { id: 'capsicum', name: 'Green Capsicum (Shimla Mirch)', pack: '500 g', price: 35, cat: 'fresh' },
-      { id: 'broccoli', name: 'Broccoli', pack: '1 piece', price: 60, cat: 'fresh' }
+      { id: 'broccoli', name: 'Broccoli', pack: '1 piece', price: 60, cat: 'fresh' },
+      { id: 'peas', name: 'Peas (Matar ke Dane)', pack: '500 g', price: 36, cat: 'fresh' }
     ];
 
     const READY_PRODUCTS = [
       { id: 'peeled-garlic', name: 'Peeled Garlic', pack: '200 g', price: 65, cat: 'ready' },
       { id: 'peeled-onion', name: 'Peeled Onion', pack: '250 g', price: 35, cat: 'ready' },
       { id: 'diced-onion', name: 'Diced Onion', pack: '250 g', price: 35, cat: 'ready' },
-      { id: 'grated-ginger', name: 'Grated Ginger', pack: '100 g', price: 30, cat: 'ready' },
-      { id: 'peas', name: 'Peas (Matar ke Dane)', pack: '250 g', price: 36, cat: 'ready' },
-      { id: 'chopped-capsicum', name: 'Chopped Capsicum', pack: '200 g', price: 35, cat: 'ready' }
+      { id: 'grated-ginger', name: 'Grated Ginger', pack: '100 g', price: 30, cat: 'ready' }
     ];
 
     // Campaign products are separate SKUs so their deal prices remain explicit in the cart and order record.
@@ -1983,55 +3692,52 @@ input[type=radio]:checked+label,input[type=checkbox]:checked+label{background:#e
 
     function viewHome() {
       const popular = [
-        {id:'potato',name:'Potato',image:'render-potato.webp',pack:'2 kg',price:50},
-        {id:'onion',name:'Onion',image:'render-onion.webp',pack:'1 kg',price:40},
-        {id:'tomato',name:'Tomato',image:'render-tomato.webp',pack:'500 g',price:25},
-        {id:'carrot',name:'Carrot',image:'render-carrot.webp',pack:'500 g',price:30},
-        {id:'cauliflower',name:'Cut Cauliflower',image:'cut-cauliflower-bowl.webp',pack:'500 g',price:35}
+        {id:'potato',name:'Potato',image:'render-potato.webp',pack:'2 kg',price:50,url:'/vegetables?q=Potato'},
+        {id:'onion',name:'Onion',image:'render-onion.webp',pack:'1 kg',price:40,url:'/vegetables?q=Onion'},
+        {id:'tomato',name:'Tomato',image:'render-tomato.webp',pack:'500 g',price:25,url:'/vegetables?q=Tomato'},
+        {id:'carrot',name:'Carrot',image:'render-carrot.webp',pack:'500 g',price:30,url:'/vegetables?q=Carrot'},
+        {id:'cauliflower',name:'Cauliflower',image:'cut-cauliflower-bowl.webp',pack:'500 g',price:35,url:'/vegetables?q=Cauliflower'},
+        {id:'peas',name:'Peas (Matar)',image:'render-peas.webp',pack:'500 g',price:36,url:'/vegetables?q=Peas'}
       ];
       return `
         <main class="kf-home kf-home-rebuilt kf-home-refined">
-          <section class="kf-home-hero">
-            <div class="kf-home-copy">
-              <span class="kf-kicker"><i></i> FRESHNESS, DELIVERED TO YOUR DOOR</span>
-              <h1>From farms to your doorstep.</h1>
-              <p>Farm-fresh vegetables, carefully selected, hygienically handled at our Derabassi unit and delivered to your doorstep.</p>
+          <section class="kf-home-welcome-offer" aria-label="First order offer">
+            <div class="kf-welcome-offer-copy">
+              <span class="kf-kicker"><i></i> FIRST ORDER BENEFIT</span>
+              <h1>Get <span>₹50 OFF</span> on your first order</h1>
+              <p>Freshness, delivered from farm to your doorstep.</p>
             </div>
-            <div class="kf-home-visual">
-              <img src="/static/kaptron-fresh-hero.webp" alt="Fresh vegetables selected for Kaptron Fresh customers" fetchpriority="high">
+            <div class="kf-welcome-offer-action">
+              <label for="homeWelcomePhone">Your mobile number</label>
+              <div class="kf-welcome-offer-form">
+                <input id="homeWelcomePhone" type="tel" maxlength="10" inputmode="numeric" placeholder="Enter 10-digit mobile number">
+                <button class="btn" type="button" onclick="claimWelcomeOffer('homeWelcomePhone')">Claim ₹50 offer</button>
+              </div>
+              <small>For eligible first-time customers. Mobile verification and checkout eligibility apply.</small>
             </div>
           </section>
 
-
-
           <section class="kf-home-quicknav" aria-label="Shop categories">
-            <button class="kf-quicknav-fresh" onclick="go('/vegetables')"><span class="kf-quicknav-icon">🥬</span><span class="kf-quicknav-text"><b>Fresh Vegetables</b><small>Everyday produce for your kitchen</small><strong>Shop now <i>→</i></strong></span></button>
-            <button class="kf-quicknav-ready" onclick="go('/ready-to-cook')"><span class="kf-quicknav-icon">🥣</span><span class="kf-quicknav-text"><b>Ready to Cook</b><small>Prepared ingredients, less kitchen prep</small><strong>Explore <i>→</i></strong></span></button>
-            <button class="kf-quicknav-sub" onclick="go('/subscriptions')"><span class="kf-quicknav-icon">♧</span><span class="kf-quicknav-text"><b>Subscriptions</b><small>Regular baskets, on your schedule</small><strong>Explore plans <i>→</i></strong></span><span class="kf-sub-price-callout"><small>STARTING FROM</small><b>₹149</b><em>per delivery</em></span></button>
+            <button class="kf-quicknav-fresh" onclick="go('/vegetables')"><span class="kf-quicknav-icon" aria-hidden="true">🥬</span><span class="kf-quicknav-text"><b>Fresh Vegetables</b><small>Everyday produce for your kitchen</small><strong>Shop now <i>→</i></strong></span></button>
+            <button class="kf-quicknav-ready" onclick="go('/ready-to-cook')"><span class="kf-quicknav-icon" aria-hidden="true">🥣</span><span class="kf-quicknav-text"><b>Ready to Cook</b><small>Prepared ingredients, less kitchen prep</small><strong>Explore <i>→</i></strong></span></button>
+            <button class="kf-quicknav-sub" onclick="go('/subscriptions')"><span class="kf-quicknav-icon" aria-hidden="true">🧺</span><span class="kf-quicknav-text"><b>Subscriptions</b><small>Build your own basket</small><strong>Explore plans <i>→</i></strong></span><span class="kf-sub-price-callout"><small>EXTRA SAVINGS</small><b>Up to 15%</b><em>on subscriptions</em></span></button>
+            <button type="button" class="kf-home-deal-panel kf-offer-preview" onclick="go('/offers')"><span class="kf-deal-panel-icon" aria-hidden="true">🏷️</span><span class="eyebrow">LIMITED-TIME SAVINGS</span><b>Offers</b><small>Special prices and seasonal savings</small><strong>Explore offers <i>→</i></strong></button>
+            <button type="button" class="kf-home-deal-panel kf-bulk-preview" onclick="go('/bulk-deals')"><span class="kf-deal-panel-icon" aria-hidden="true">📦</span><span class="eyebrow">FAMILY-SIZE VALUE</span><b>Bulk Orders</b><small>Value packs for bigger requirements</small><strong>Explore bulk deals <i>→</i></strong></button>
           </section>
 
           <section class="kf-home-section kf-home-top-products">
             <div class="kf-top-products-box">
-              <div class="kf-section-heading"><div><span class="eyebrow">CUSTOMER FAVOURITES</span><h2>Most-sold vegetables</h2><p>Five everyday favourites from our selection.</p></div><button class="kf-outline-action" onclick="go('/vegetables')">View all vegetables →</button></div>
-              <div class="kf-product-shortcuts kf-top-five">
-                ${popular.map(p => `<a class="kf-shortcut-card" href="/vegetables?q=${encodeURIComponent(p.name)}"><div class="kf-shortcut-image"><img src="/static/${p.image}?v=20261209" alt="${p.name}" loading="lazy"></div><div class="kf-shortcut-meta"><b>${p.name}</b><span>${p.pack}</span><strong>₹${p.price}</strong></div><span class="kf-shortcut-arrow">↗</span></a>`).join('')}
+              <div class="kf-section-heading"><div><span class="eyebrow">CUSTOMER FAVOURITES</span><h2>Top 6 vegetables</h2><p>Everyday favourites, including fresh peas (matar).</p></div><button class="kf-outline-action" onclick="go('/vegetables')">View all vegetables →</button></div>
+              <div class="kf-product-shortcuts kf-top-five kf-top-six">
+                ${popular.map(p => `<a class="kf-shortcut-card" href="${p.url}"><div class="kf-shortcut-image"><img src="/static/${p.image}?v=20261209" alt="${p.name}" loading="lazy"></div><div class="kf-shortcut-meta"><b>${p.name}</b><span>${p.pack}</span><strong>₹${p.price}</strong></div><span class="kf-shortcut-arrow">↗</span></a>`).join('')}
               </div>
             </div>
-          </section>
-
-          <section class="kf-home-deal-previews" aria-label="Explore offers and bulk deals">
-            <button type="button" class="kf-home-deal-panel kf-offer-preview" onclick="go('/offers')">
-              <span class="kf-deal-panel-icon">✦</span><span class="eyebrow">LIMITED-TIME SAVINGS</span><h2>Offers</h2><p>Discover special prices and seasonal savings on selected vegetables.</p><strong>Explore offers <i>→</i></strong>
-            </button>
-            <button type="button" class="kf-home-deal-panel kf-bulk-preview" onclick="go('/bulk-deals')">
-              <span class="kf-deal-panel-icon">▦</span><span class="eyebrow">FAMILY-SIZE VALUE</span><h2>Bulk Deals</h2><p>Explore larger packs, compare prices and save on everyday essentials.</p><strong>Explore bulk deals <i>→</i></strong>
-            </button>
           </section>
         </main>
       `;
     }
 
-        function viewCatalog(type) {
+    function viewCatalog(type) {
       const isReady = type === 'ready';
       const source = isReady ? READY_PRODUCTS : FRESH_PRODUCTS;
       const q = state.searchQuery.toLowerCase();
@@ -2062,155 +3768,103 @@ input[type=radio]:checked+label,input[type=checkbox]:checked+label{background:#e
       const plans = {
         weekly: { label: 'Weekly', desc: '1 delivery per week', count: 4, disc: 0 },
         twice: { label: 'Twice a week', desc: '2 deliveries per week', count: 8, disc: 0.05 },
-        thrice: { label: 'Thrice a week', desc: '3 deliveries per week', count: 12, disc: 0.10 },
+        thrice: { label: 'Three times a week', desc: '3 deliveries per week', count: 12, disc: 0.10 },
         daily: { label: 'Daily', desc: '7 deliveries per week', count: 28, disc: 0.15 }
       };
-
-      let perDelivery = 0;
-      if (state.subMode === 'standard') {
-        perDelivery = STANDARD_BASKETS[state.subBasket].price;
-      } else {
-        perDelivery = Object.entries(state.subCustomCart).reduce((sum, [id, q]) => {
-          const item = FRESH_PRODUCTS.find(x => x.id === id);
-          return sum + (item ? item.price * q : 0);
-        }, 0);
-      }
-
+      const perDelivery = Object.entries(state.subCustomCart).reduce((sum, [id, q]) => {
+        const item = FRESH_PRODUCTS.find(x => x.id === id);
+        return sum + (item ? item.price * q : 0);
+      }, 0);
       const plan = plans[state.subFreq];
       const subTotal = perDelivery * plan.count;
       const discountAmt = Math.round(subTotal * plan.disc);
       const finalTotal = subTotal - discountAmt;
-
       return `
         <section class="hero page-hero-compact" style="min-height:220px;padding:34px 40px">
-          <div class="hero-copy" style="max-width:660px">
+          <div class="hero-copy" style="max-width:700px">
             <span class="eyebrow">Subscription &amp; Save</span>
-            <h1>Fresh baskets,<br>on your schedule.</h1>
-            <p style="margin:0">Choose one of our three standard baskets or build a basket of your own. See the complete 4-week price and savings before entering your details.</p>
+            <h1>Build your basket.<br>Choose your schedule.</h1>
+            <p style="margin:0">Select the vegetables and quantities you want, then choose how often you would like them delivered. Save up to 15% with a subscription.</p>
           </div>
         </section>
-
         <form onsubmit="submitSubscription(event)">
           <section class="panel" style="padding:22px">
-            <span class="eyebrow">Step 1</span>
-            <h2>Choose your basket</h2>
-            <div class="sub-basket-mode">
-              <button type="button" class="sub-mode-choice ${state.subMode === 'standard' ? 'active' : ''}" aria-pressed="${state.subMode === 'standard' ? 'true' : 'false'}" onclick="state.subMode='standard';render()">
-                <span class="sub-mode-icon">▦</span><span><b>Choose a ready-made basket</b><small>Pick one of our three carefully planned baskets</small></span><span class="sub-mode-check">${state.subMode === 'standard' ? '✓' : ''}</span>
-              </button>
-              <button type="button" class="sub-mode-choice ${state.subMode === 'custom' ? 'active' : ''}" aria-pressed="${state.subMode === 'custom' ? 'true' : 'false'}" onclick="state.subMode='custom';render()">
-                <span class="sub-mode-icon">＋</span><span><b>Build your own basket</b><small>Select vegetables and quantities yourself</small></span><span class="sub-mode-check">${state.subMode === 'custom' ? '✓' : ''}</span>
-              </button>
-            </div>
-            ${state.subMode === 'standard' ? `
-            <div class="basket-grid basket-grid-premium">
-              ${Object.entries(STANDARD_BASKETS).map(([k, b]) => `
-                <div role="button" tabindex="0" class="basket-choice basket-choice-premium ${state.subMode === 'standard' && state.subBasket === k ? 'selected' : ''}" aria-pressed="${state.subMode === 'standard' && state.subBasket === k ? 'true' : 'false'}" onclick="state.subMode='standard';state.subBasket='${k}';render()">
-                  <div class="basket-card-top"><span class="basket-kicker">PUREVEGGIES BASKET</span><span class="basket-check" aria-hidden="true">✓</span></div>
-                  <div class="basket-visual"><img src="/static/${k === 'essential' ? 'basket-essentials.webp' : k === 'salad' ? 'basket-salad.webp' : 'basket-everyday-mix.webp'}" alt="${b.name} — fresh vegetables included in this basket" loading="lazy"></div>
-                  <h3>${b.name}</h3>
-                  <div class="basket-price">₹${b.price}<small> / delivery</small></div>
-                  <p class="basket-sub">${b.sub}</p><p class="basket-contents">${b.contents}</p><span class="basket-select-label">Choose this basket →</span>
-                </div>
+            <span class="eyebrow">STEP 1 OF 4</span>
+            <h2>Build your own basket</h2>
+            <p class="muted">Choose your preferred fresh vegetables and quantities. Your basket is fully customisable. Minimum basket value: ₹149 per delivery.</p>
+            <div class="products sub-vegetable-grid">
+              ${FRESH_PRODUCTS.map(p => `
+                <article class="product">
+                  <div>
+                    <div class="emoji product-image-wrap"><img class="product-render" src="${p.id === 'cauliflower' ? '/static/cut-cauliflower-bowl.webp?v=3' : p.id === 'capsicum' ? '/static/green-capsicum-studio.webp?v=3' : p.id === 'peas' ? '/static/render-peas.webp?v=3' : `/static/pv-render-${p.id}.webp`}" alt="${p.name}" loading="lazy" onerror="this.style.display='none';this.parentElement.textContent='🥬'"></div>
+                    <h3>${p.name}</h3><small>${p.pack}</small>
+                  </div>
+                  <div class="prodrow"><b>₹${p.price}</b><div class="qty">
+                    <button type="button" aria-label="Remove ${p.name}" onclick="state.subCustomCart['${p.id}']=Math.max(0,(state.subCustomCart['${p.id}']||0)-1);render()">−</button>
+                    <span><b>${state.subCustomCart[p.id] || 0}</b></span>
+                    <button type="button" aria-label="Add ${p.name}" onclick="state.subCustomCart['${p.id}']=(state.subCustomCart['${p.id}']||0)+1;render()">+</button>
+                  </div></div>
+                </article>
               `).join('')}
             </div>
-            ` : ''}
-
-            ${state.subMode === 'custom' ? `
-              <div style="margin-top:14px">
-                <h3>Build your customised fresh-vegetable basket</h3>
-                <p class="muted">Choose the quantities you want. Only fresh vegetables are included in subscriptions; peeled and chopped products remain in the separate Ready to Cook section. Minimum custom basket: ₹149 per delivery.</p>
-                <div class="products">
-                  ${FRESH_PRODUCTS.map(p => `
-                    <article class="product">
-                      <div>
-                        <div class="emoji product-image-wrap"><img class="product-render" src="${p.id === 'cauliflower' ? '/static/cut-cauliflower-bowl.webp?v=3' : p.id === 'capsicum' ? '/static/green-capsicum-studio.webp?v=3' : `/static/pv-render-${p.id}.webp`}" alt="${p.name}" loading="lazy" onerror="this.style.display='none';this.parentElement.textContent='🥬'"></div>
-                        <h3>${p.name}</h3>
-                        <small>${p.pack}</small>
-                      </div>
-                      <div class="prodrow">
-                        <b>₹${p.price}</b>
-                        <div class="qty">
-                          <button type="button" onclick="state.subCustomCart['${p.id}']=Math.max(0,(state.subCustomCart['${p.id}']||0)-1);render()">−</button>
-                          <span><b>${state.subCustomCart[p.id] || 0}</b></span>
-                          <button type="button" onclick="state.subCustomCart['${p.id}']=(state.subCustomCart['${p.id}']||0)+1;render()">+</button>
-                        </div>
-                      </div>
-                    </article>
-                  `).join('')}
-                </div>
-              </div>
-            ` : ''}
           </section>
 
           <div class="sub-step-top-grid">
-          <section class="panel sub-step-panel sub-plan-panel">
-            <div class="sub-step-heading"><span class="step-number">02</span><div><span class="eyebrow">STEP 2 OF 4</span><h2>Choose your delivery plan</h2><p class="muted">Select how often you want your basket delivered.</p></div></div>
-            <div class="plan-grid plan-grid-premium">
-              ${Object.entries(plans).map(([k, p]) => `
-                <div role="button" tabindex="0" class="plan-choice plan-choice-premium ${state.subFreq === k ? 'selected' : ''}" aria-pressed="${state.subFreq === k ? 'true' : 'false'}" onclick="state.subFreq='${k}';render()">
-                  <span class="plan-icon">${k === "weekly" ? "1×" : k === "twice" ? "2×" : k === "thrice" ? "3×" : "7×"}</span><b>${p.label}</b>
-                  <div class="plan-desc">${p.desc}</div><strong class="plan-discount">${(p.disc * 100)}% off</strong><small>${p.count} deliveries / 4 weeks</small>
-                </div>
-              `).join('')}
-            </div>
-          </section>
-
-          <aside class="estimate estimate-premium sub-total-panel">
-            <div class="sub-total-main">
-              <span class="eyebrow">YOUR SUBSCRIPTION TOTAL</span><p class="estimate-caption">Estimated total for 4 weeks</p>
-              <h2 class="estimate-total">₹${finalTotal.toLocaleString('en-IN')}</h2>
-              <p class="estimate-unit">₹${perDelivery.toLocaleString('en-IN')} per delivery · ${plan.count} deliveries</p>
-            </div>
-            <div class="sub-total-lines">
-              <div class="line"><span>Basket per delivery</span><b>₹${perDelivery.toLocaleString('en-IN')}</b></div>
-              <div class="line"><span>Deliveries in 4 weeks</span><b>${plan.count}</b></div>
-              <div class="line"><span>4-week subtotal</span><b>₹${subTotal.toLocaleString('en-IN')}</b></div>
-              <div class="line"><span>Subscription discount</span><b>₹${discountAmt.toLocaleString('en-IN')} (${plan.disc * 100}%)</b></div>
-              <div class="line sub-total-pay"><b>You pay for 4 weeks</b><b>₹${finalTotal.toLocaleString('en-IN')}</b></div>
-              <div class="line sub-total-save"><span>You save</span><b>₹${discountAmt.toLocaleString('en-IN')}</b></div>
-            </div>
-          </aside>
-        </div>
-
-        <div class="sub-final-steps-grid">
-        <section class="panel sub-step-panel schedule-panel">
-          <div class="sub-step-heading"><span class="step-number">03</span><div><span class="eyebrow">STEP 3 OF 4</span>
-          <h2>Set your delivery schedule</h2><p class="muted">Choose when your basket should arrive. Your deliveries are scheduled for 8:00–11:00 AM.</p></div></div>
-          <div class="grid schedule-grid">
-            <label>Start date<input id="subStart" type="date" value="2026-12-10" required></label>
-            ${state.subFreq !== 'daily' ? `
-              <label>Preferred delivery day
-                <select id="subDay1"><option>Monday</option><option>Tuesday</option><option>Wednesday</option><option>Thursday</option><option>Friday</option><option>Saturday</option><option>Sunday</option></select>
-              </label>
-            ` : ''}
-            ${['twice','thrice'].includes(state.subFreq) ? `
-              <label>Second delivery day
-                <select id="subDay2"><option>Thursday</option><option>Monday</option><option>Tuesday</option><option>Wednesday</option><option>Friday</option><option>Saturday</option><option>Sunday</option></select>
-              </label>
-            ` : ''}
-            ${state.subFreq === 'thrice' ? `
-              <label>Third delivery day<select id="subDay3"><option>Saturday</option><option>Monday</option><option>Tuesday</option><option>Wednesday</option><option>Thursday</option><option>Friday</option><option>Sunday</option></select></label>
-            ` : ''}
+            <section class="panel sub-step-panel sub-plan-panel">
+              <div class="sub-step-heading"><span class="step-number">02</span><div><span class="eyebrow">STEP 2 OF 4</span><h2>Choose your delivery frequency</h2><p class="muted">Choose the schedule that suits your household.</p></div></div>
+              <div class="plan-grid plan-grid-premium">
+                ${Object.entries(plans).map(([k, p]) => `
+                  <div role="button" tabindex="0" class="plan-choice plan-choice-premium ${state.subFreq === k ? 'selected' : ''}" aria-pressed="${state.subFreq === k ? 'true' : 'false'}" onclick="state.subFreq='${k}';render()">
+                    <span class="plan-icon">${k === "weekly" ? "1×" : k === "twice" ? "2×" : k === "thrice" ? "3×" : "7×"}</span><b>${p.label}</b>
+                    <div class="plan-desc">${p.desc}</div><strong class="plan-discount">${(p.disc * 100)}% off</strong><small>${p.count} deliveries / 4 weeks</small>
+                  </div>
+                `).join('')}
+              </div>
+            </section>
+            <aside class="estimate estimate-premium sub-total-panel">
+              <div class="sub-total-main"><span class="eyebrow">YOUR SUBSCRIPTION TOTAL</span><p class="estimate-caption">Estimated total for 4 weeks</p>
+                <h2 class="estimate-total">₹${finalTotal.toLocaleString('en-IN')}</h2>
+                <p class="estimate-unit">₹${perDelivery.toLocaleString('en-IN')} per delivery · ${plan.count} deliveries</p>
+              </div>
+              <div class="sub-total-lines">
+                <div class="line"><span>Basket per delivery</span><b>₹${perDelivery.toLocaleString('en-IN')}</b></div>
+                <div class="line"><span>Deliveries in 4 weeks</span><b>${plan.count}</b></div>
+                <div class="line"><span>4-week subtotal</span><b>₹${subTotal.toLocaleString('en-IN')}</b></div>
+                <div class="line"><span>Subscription discount</span><b>₹${discountAmt.toLocaleString('en-IN')} (${plan.disc * 100}%)</b></div>
+                <div class="line sub-total-pay"><b>You pay for 4 weeks</b><b>₹${finalTotal.toLocaleString('en-IN')}</b></div>
+                <div class="line sub-total-save"><span>You save</span><b>₹${discountAmt.toLocaleString('en-IN')}</b></div>
+              </div>
+            </aside>
           </div>
-        </section>
 
-        <section class="panel sub-step-panel delivery-details-panel">
-            <div class="sub-step-heading"><span class="step-number">04</span><div><span class="eyebrow">STEP 4 OF 4</span>
-            <h2>Delivery details</h2><p class="muted">Add your contact and address so we can confirm your subscription. Your 4-week price is already shown above.</p></div></div>
-            <div class="grid address-grid">
-              <label>Full name<input id="subName" required></label>
-              <label>Mobile number<input id="subPhone" required value="${state.userPhone || ''}"></label>
-              <label class="wide">Delivery address<textarea id="subAddr" required placeholder="House / flat, society, street and sector"></textarea></label>
-              <label>Nearby landmark<input id="subLandmark" placeholder="e.g. near society gate / market"></label>
-              <label>PIN code<input id="subPin" value="${state.location.pin}" maxlength="6" inputmode="numeric"></label>
-              <label class="wide">Google Maps location link<input id="subMapsLink" placeholder="Paste your Google Maps share link (optional)"></label>
-              <label>Notes / dislikes<input id="subNote" placeholder="e.g. no brinjal, prefer less potato"></label>
-            </div>
-            <button class="btn" type="submit" style="margin-top:14px">Continue with subscription request →</button>
-            <p class="muted" style="margin-top:8px">Your request will be reviewed and confirmed by the Kaptron Fresh team before activation.</p>
-          </section>
-        </div>
+          <div class="sub-final-steps-grid">
+            <section class="panel sub-step-panel schedule-panel">
+              <div class="sub-step-heading"><span class="step-number">03</span><div><span class="eyebrow">STEP 3 OF 4</span><h2>Set your delivery schedule</h2><p class="muted">Deliveries are scheduled for 8:00–11:00 AM.</p></div></div>
+              <div class="grid schedule-grid">
+                <label>Start date<input id="subStart" type="date" value="${new Date().toISOString().slice(0,10)}" required></label>
+                ${state.subFreq !== 'daily' ? `<label>Preferred delivery day<select id="subDay1"><option>Monday</option><option>Tuesday</option><option>Wednesday</option><option>Thursday</option><option>Friday</option><option>Saturday</option><option>Sunday</option></select></label>` : ''}
+                ${['twice','thrice'].includes(state.subFreq) ? `<label>Second delivery day<select id="subDay2"><option>Thursday</option><option>Monday</option><option>Tuesday</option><option>Wednesday</option><option>Friday</option><option>Saturday</option><option>Sunday</option></select></label>` : ''}
+                ${state.subFreq === 'thrice' ? `<label>Third delivery day<select id="subDay3"><option>Saturday</option><option>Monday</option><option>Tuesday</option><option>Wednesday</option><option>Thursday</option><option>Friday</option><option>Sunday</option></select></label>` : ''}
+              </div>
+            </section>
+            <section class="panel sub-step-panel delivery-details-panel">
+              <div class="sub-step-heading"><span class="step-number">04</span><div><span class="eyebrow">STEP 4 OF 4</span><h2>Delivery details &amp; exact location</h2><p class="muted">Share your address and Google Maps location so our delivery team can find you accurately.</p></div></div>
+              <div class="grid address-grid">
+                <label>Full name<input id="subName" required></label>
+                <label>Mobile number<input id="subPhone" required value="${state.userPhone || ''}"></label>
+                <label class="wide">Delivery address<textarea id="subAddr" required placeholder="House / flat, society, street and sector"></textarea></label>
+                <label>Nearby landmark<input id="subLandmark" placeholder="e.g. near society gate / market"></label>
+                <label>PIN code<input id="subPin" value="${state.location.pin}" maxlength="6" inputmode="numeric"></label>
+                <label class="wide">Google Maps share link
+                  <input id="subMapsLink" type="url" required placeholder="Paste your Google Maps share link">
+                </label>
+                <p class="muted wide" style="margin:-6px 0 0;font-size:12px">Open Google Maps, select your home or society entrance, tap Share → Copy link, then paste the link here.</p>
+                <label class="wide">Notes / dislikes<input id="subNote" placeholder="e.g. no brinjal, prefer less potato"></label>
+              </div>
+              <button class="btn" type="submit" style="margin-top:14px">Continue with subscription request →</button>
+              <p class="muted" style="margin-top:8px">Your request will be reviewed and confirmed by the Kaptron Fresh team before activation.</p>
+            </section>
+          </div>
         </form>
       `;
     }
@@ -2249,32 +3903,32 @@ input[type=radio]:checked+label,input[type=checkbox]:checked+label{background:#e
           <p class="muted" style="margin:0">Review your fresh picks, adjust quantities and choose where you would like them delivered. Orders placed before 5 PM are delivered the next day between 8–11 AM.</p>
         </section>
 
-        <div style="display:grid;grid-template-columns:1.25fr .75fr;gap:22px;align-items:start">
-          <div>
-            <section class="panel">
+        <div class="cart-layout checkout-layout">
+          <div class="cart-main">
+            <section class="panel cart-items">
               <div class="head">
                 <h2 style="margin:0">Cart items</h2>
                 <button class="btn alt sm" onclick="go('/vegetables')">＋ Add more items</button>
               </div>
               ${lines.map(l => `
-                <div class="line" style="align-items:center;gap:10px">
-                  <div>
+                <div class="line cart-product-line" style="align-items:center;gap:10px">
+                  <div class="cart-product-info">
                     <b>${l.name}</b> <small>(${l.pack} · ₹${l.price}/pack)</small>
                   </div>
-                  <div style="display:flex;align-items:center;gap:10px">
+                  <div class="cart-product-actions">
                     <div class="qty">
                       <button onclick="updateQty('${l.id}', -1)">−</button>
                       <span><b>${l.qty}</b></span>
                       <button onclick="updateQty('${l.id}', 1)">+</button>
                     </div>
-                    <b style="min-width:52px;text-align:right">₹${l.line}</b>
-                    <button style="border:0;background:none;color:#888;cursor:pointer" onclick="delete state.cart['${l.id}'];updateCartBadge();render()">✕</button>
+                    <b class="cart-product-price">₹${l.line}</b>
+                    <button class="cart-product-remove" aria-label="Remove ${l.name}" onclick="delete state.cart['${l.id}'];updateCartBadge();render()">✕</button>
                   </div>
                 </div>
               `).join('')}
             </section>
 
-            <section class="panel" style="margin-top:18px">
+            <section class="panel cart-delivery" style="margin-top:18px">
               <h2>Step 2 — Delivery details</h2>
               <form onsubmit="submitOrder(event)">
                 <div class="grid">
@@ -2283,8 +3937,10 @@ input[type=radio]:checked+label,input[type=checkbox]:checked+label{background:#e
                   <label class="wide">Delivery address *<textarea id="chkAddr" required placeholder="House/flat number, society, street in Zirakpur"></textarea></label>
                   <label>Nearby landmark<input id="chkLandmark" placeholder="e.g. near society gate / Metro Mall"></label>
                   <div class="wide">
-                    <button type="button" class="btn alt sm" onclick="document.getElementById('chkPinLoc').value='30.6425, 76.8173';flash('Current GPS location captured')">📍 Use my current location</button>
-                    <label style="margin-top:8px">Google Maps share link / pin (optional)<input id="chkMapsLink" placeholder="Paste Google Maps link or coordinates"></label>
+                    <label>Google Maps share link
+                      <input id="chkMapsLink" type="url" required placeholder="Paste your Google Maps share link">
+                    </label>
+                    <small class="muted" style="display:block;margin-top:4px">Open Google Maps, select your home or society entrance, tap Share → Copy link, then paste the link here.</small>
                   </div>
                   <label>PIN code<input id="chkPin" value="${state.location.pin}" maxlength="6"></label>
                   <label>Order note<input id="chkNote" placeholder="Optional instructions"></label>
@@ -2298,7 +3954,7 @@ input[type=radio]:checked+label,input[type=checkbox]:checked+label{background:#e
             </section>
           </div>
 
-          <section class="panel">
+          <section class="panel cart-summary">
             <h2>Price details</h2>
             <div class="line"><span>Items</span><b>₹${itemsSub}</b></div>
             <div class="line"><span>Delivery</span><b>${delivery === 0 ? 'FREE' : '₹' + delivery}</b></div>
@@ -2376,10 +4032,6 @@ input[type=radio]:checked+label,input[type=checkbox]:checked+label{background:#e
     function viewOffers() {
       const deals = DEAL_PRODUCTS.filter(d => d.active && d.id === 'deal-potato-clearance-1kg');
       return `
-        <section class="offer-banner offer-welcome">
-          <div><span class="eyebrow" style="color:#d8ead5!important">FIRST ORDER BENEFIT</span><h2 style="color:#ffffff!important;text-shadow:none">₹50 OFF your first order</h2><p>Verify your mobile number to reserve your welcome offer. One eligible first-order offer per customer; final eligibility is checked at checkout.</p></div>
-          <div class="offer-box"><b>New to Kaptron Fresh?</b><p>Claim your welcome saving before checkout.</p><input id="offersWelcomePhone" type="tel" maxlength="10" placeholder="10-digit mobile number"><button class="btn" onclick="claimWelcomeOffer('offersWelcomePhone')">Claim ₹50 offer</button></div>
-        </section>
         <section class="section-block">
           <div class="section-heading"><div><span class="eyebrow">WHILE STOCKS LAST</span><h2>Steal deals</h2><p class="muted">Short-run offers for selected vegetables. Availability can change as clearance stock runs out.</p></div></div>
           <div class="deal-grid">
@@ -2551,7 +4203,14 @@ input[type=radio]:checked+label,input[type=checkbox]:checked+label{background:#e
             <form method="post" action="/feedback/review" class="feedback-form">
               <input type="hidden" name="_csrf_token" value="${document.querySelector('meta[name=\'pv-csrf-token\']')?.content || ''}">
               <label>Your name<input name="name" required maxlength="80" placeholder="Enter your name"></label>
-              <label>Your rating<select name="rating" required><option value="5">★★★★★ – Excellent</option><option value="4">★★★★ – Very good</option><option value="3">★★★ – Good</option><option value="2">★★ – Could be better</option><option value="1">★ – Poor</option></select></label>
+              <fieldset class="review-rating-field">
+                <legend>Your rating</legend>
+                <div class="review-star-picker" role="radiogroup" aria-label="Choose a rating from 1 to 5 stars">
+                  ${[1,2,3,4,5].map(n => `<button type="button" class="rating-star" data-rating="${n}" role="radio" aria-checked="${n===5?'true':'false'}" aria-label="${n} ${n===1?'star':'stars'}" onclick="selectReviewRating(${n})">${n===5?'★':'☆'}</button>`).join('')}
+                </div>
+                <input type="hidden" name="rating" id="reviewRatingValue" value="5">
+                <span class="review-rating-hint" id="reviewRatingHint" aria-live="polite">Excellent · 5 out of 5</span>
+              </fieldset>
               <label>Your review<textarea name="review" required minlength="12" maxlength="1200" placeholder="Tell us about the freshness, quality, delivery or overall experience..." rows="5"></textarea></label>
               <button class="btn" type="submit">Submit review</button>
             </form>
@@ -2576,6 +4235,21 @@ input[type=radio]:checked+label,input[type=checkbox]:checked+label{background:#e
           </div>
         </section>
       `;
+    }
+
+    function selectReviewRating(value) {
+      const rating = Math.max(1, Math.min(5, Number(value) || 5));
+      const labels = {1:'Poor',2:'Could be better',3:'Good',4:'Very good',5:'Excellent'};
+      const hidden = document.getElementById('reviewRatingValue');
+      const hint = document.getElementById('reviewRatingHint');
+      if (hidden) hidden.value = String(rating);
+      document.querySelectorAll('.rating-star').forEach(button => {
+        const n = Number(button.dataset.rating);
+        button.textContent = n <= rating ? '★' : '☆';
+        button.setAttribute('aria-checked', n === rating ? 'true' : 'false');
+        button.classList.toggle('is-active', n <= rating);
+      });
+      if (hint) hint.textContent = `${labels[rating]} · ${rating} out of 5`;
     }
 
     function escapeReviewText(value) {
@@ -2825,7 +4499,7 @@ input[type=radio]:checked+label,input[type=checkbox]:checked+label{background:#e
       if (!Object.keys(state.cart).length) { flash('Your cart is empty.'); return; }
       const value=id=>document.getElementById(id)?.value?.trim()||'';
       const payload={_csrf_token:document.querySelector('meta[name="pv-csrf-token"]')?.content||'',cart:JSON.stringify(state.cart),name:value('chkName'),phone:value('chkPhone'),address:value('chkAddr'),landmark:value('chkLandmark'),maps_link:value('chkMapsLink'),pincode:value('chkPin'),note:value('chkNote'),method:value('chkMethod')||'UPI'};
-      if(!payload.name||!payload.phone||!payload.address||!/^\d{6}$/.test(payload.pincode)){flash('Please complete your name, mobile number, address and 6-digit PIN code.');return;}
+      if(!payload.name||!payload.phone||!payload.address||!payload.maps_link||!/\d{6}$/.test(payload.pincode)){flash('Please complete your name, mobile number, address, Google Maps share link and 6-digit PIN code.');return;}
       try { localStorage.setItem('pureveggies_cart_v1', JSON.stringify(state.cart)); } catch(err) { flash('Your cart could not be saved.'); return; }
       const form=document.createElement('form');form.method='POST';form.action='/checkout';
       Object.entries(payload).forEach(([k,v])=>{const input=document.createElement('input');input.type='hidden';input.name=k;input.value=v;form.appendChild(input);});
@@ -2845,11 +4519,10 @@ input[type=radio]:checked+label,input[type=checkbox]:checked+label{background:#e
       const address = document.getElementById('subAddr')?.value.trim() || '';
       const pincode = document.getElementById('subPin')?.value.trim() || '';
       const note = document.getElementById('subNote')?.value.trim() || '';
-      if (!name || !phone || !address || !/^\d{6}$/.test(pincode)) { flash('Please complete your name, mobile, delivery address and 6-digit PIN code.'); return; }
-      const custom = state.subMode === 'custom';
-      const per = custom ? Object.entries(state.subCustomCart).reduce((sum,[id,q]) => { const p=FRESH_PRODUCTS.find(x=>x.id===id); return sum+(p?p.price*q:0); },0) : STANDARD_BASKETS[state.subBasket].price;
-      if (custom && per < 149) { flash('Your custom basket must be worth at least ₹149 per delivery.'); return; }
-      const payload = {_csrf_token:document.querySelector('meta[name="pv-csrf-token"]')?.content||'',basket_type:custom?'custom':'standard',basket_id:state.subBasket,frequency:state.subFreq,start_date:start,day_one:day1,day_two:day2,day_three:day3,landmark,maps_link,name,phone,address,pincode,note,custom_cart:JSON.stringify(state.subCustomCart)};
+      if (!name || !phone || !address || !maps_link || !/^\d{6}$/.test(pincode)) { flash('Please complete your name, mobile, delivery address, Google Maps share link and 6-digit PIN code.'); return; }
+      const per = Object.entries(state.subCustomCart).reduce((sum,[id,q]) => { const p=FRESH_PRODUCTS.find(x=>x.id===id); return sum+(p?p.price*q:0); },0);
+      if (per < 149) { flash('Please build a basket worth at least ₹149 per delivery.'); return; }
+      const payload = {_csrf_token:document.querySelector('meta[name="pv-csrf-token"]')?.content||'',basket_type:'custom',basket_id:'custom',frequency:state.subFreq,start_date:start,day_one:day1,day_two:day2,day_three:day3,landmark,maps_link,name,phone,address,pincode,note,custom_cart:JSON.stringify(state.subCustomCart)};
       const form=document.createElement('form'); form.method='POST'; form.action='/subscribe';
       Object.entries(payload).forEach(([k,v])=>{const input=document.createElement('input');input.type='hidden';input.name=k;input.value=v;form.appendChild(input);});
       document.body.appendChild(form); form.submit();
@@ -3020,7 +4693,7 @@ input[type=radio]:checked+label,input[type=checkbox]:checked+label{background:#e
       else if (r === '/updates') root.innerHTML = viewUpdates();
       else if (r === '/bulk-deals') root.innerHTML = viewBulkDeals();
       else if (r === '/about') root.innerHTML = viewAbout();
-      else if (r === '/feedback') { root.innerHTML = viewFeedback(); loadFeedbackDetails(); }
+      else if (r === '/feedback') { root.innerHTML = viewFeedback(); selectReviewRating(5); loadFeedbackDetails(); }
       else if (r === '/privacy') root.innerHTML = viewPrivacy();
       else if (r === '/admin/login') root.innerHTML = viewAdminLogin();
       else if (r === '/admin') root.innerHTML = viewAdminDashboard();
@@ -3034,6 +4707,7 @@ input[type=radio]:checked+label,input[type=checkbox]:checked+label{background:#e
 
     window.onload = function () {
       render();
+      updateCartBadge();
       if (!localStorage.getItem('pv_consent')) {
         document.getElementById('pvConsent').style.display = 'block';
       }
